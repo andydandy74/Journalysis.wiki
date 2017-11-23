@@ -1,5 +1,5 @@
 ## Class Journal
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | Journal.ByString | Journal |
 | GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[]..[] |
@@ -22,7 +22,7 @@
 | Version | Journal.RevitVersion | Integer |
 
 ## Class JournalLine
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | - |
 | Block | JournalLine.Block | Integer |
@@ -33,14 +33,14 @@
 ### Subclass JournalAddinEvent
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | MessageText | JournalAddinEvent.Text | String |
 
 ### Subclass JournalAPIMessage
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property |  Dynamo Node | Data Type |
 | --- | --- | --- |
 | MessageText | JournalAPIMessage.Text | String |
 | MessageType | JournalAPIMessage.Type | String |
@@ -48,7 +48,7 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalCommand
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | CommandDescription | JournalCommand.Description | String |
 | CommandID | JournalCommand.ID | String |
@@ -62,7 +62,7 @@ No specific methods or properties
 ### Subclass JournalData
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalData.Key | String |
 | Values | JournalData.Values | String[]..[] |
@@ -70,7 +70,7 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalDirective
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalDirective.Key | String |
 | Values | JournalDirective.Values | String[]..[] |
@@ -78,7 +78,7 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalGUIResourceUsage
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Available | JournalGUIResourceUsage.Available | Integer |
 | Used | JournalGUIResourceUsage.Used | Integer |
@@ -87,14 +87,14 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalKeyboardEvent
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalKeyboardEvent.Key | String |
 
 ### Subclass JournalMemoryMetrics
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | RAMAvailable | JournalMemoryMetrics.RAMAvailable | Integer |
 | RAMPeak | JournalMemoryMetrics.RAMPeak | Integer |
@@ -111,7 +111,7 @@ No specific methods or properties
 ### Subclass JournalMouseEvent
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Data | JournalMouseEvent.Data | Integer[]..[] |
 | MouseEventType | JournalMouseEvent.Type | String |
@@ -119,7 +119,7 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalTimeStamp
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | DateTime | JournalTimeStamp.DateTime | DateTime |
 | Description | JournalTimeStamp.Description | String |
@@ -128,13 +128,13 @@ _(Inherits from ```JournalLine```)_
 ### Subclass JournalUIEvent
 _(Inherits from ```JournalLine```)_
 
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Data | JournalUIEvent.Data | String[]..[] |
 | UIEventType | JournalUIEvent.Type | String |
 
 ## Other
-| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | - | Journal.LoadedAssemblies | String[]..[] |
 | - | Journal.LoadedModels | String[]..[] |
