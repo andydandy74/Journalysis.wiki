@@ -16,7 +16,7 @@
 | Path | Journal.Path | String |
 | PlaybackInterrupted | Journal.PlaybackInterrupted | Boolean |
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
-| SessionTermintedProperly | SessionTermintedProperly | Boolean |
+| SessionTerminatedProperly | SessionTerminatedProperly | Boolean |
 | SessionTime | Journal.SessionTime | TimeSpan |
 | StartupTime | Journal.StartupTime | TimeSpan |
 | User | Journal.User | String |
