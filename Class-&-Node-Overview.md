@@ -1,22 +1,31 @@
 ## Class Journal
-| Python Method / Property | Corresponding Dynamo Node |
-| --- | --- |
-| \_\_init\_\_() | Journal.ByString |
-| BlockCount | Journal.BlockCount |
-| Branch | Journal.RevitBranch |
-| Build | Journal.RevitBuild |
-| GetLinesByBlock() | Journal.GetLinesByBlock |
-| GetLinesByBlocks() | Journal.GetLinesByBlock |
-| GetLinesByType() | Journal.GetLinesByType |
-| GetLinesByTypes() | Journal.GetLinesByType |
-| IsInPlaybackMode | Journal.IsInPlaybackMode |
-| LineCount | Journal.LineCount |
-| Lines | Journal.Lines |
-| Path | Journal.Path |
-| PlaybackInterrupted | Journal.PlaybackInterrupted |
-| ProcessingTime | Journal.ProcessingTime |
-| SessionTermintedProperly | SessionTermintedProperly |
-| SessionTime | Journal.SessionTime |
-| StartupTime | Journal.StartupTime |
-| User | Journal.User |
-| Version | Journal.RevitVersion |
+| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | Journal.ByString | Journal |
+| BlockCount | Journal.BlockCount | Integer |
+| Branch | Journal.RevitBranch | String |
+| Build | Journal.RevitBuild | String |
+| GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[]..[] |
+| GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[]..[] |
+| GetLinesByType() | Journal.GetLinesByType | JournalLine[]..[] |
+| GetLinesByTypes() | Journal.GetLinesByType | JournalLine[]..[] |
+| IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
+| LineCount | Journal.LineCount | Integer |
+| Lines | Journal.Lines | JournalLine[]..[] |
+| Path | Journal.Path | String |
+| PlaybackInterrupted | Journal.PlaybackInterrupted | Boolean |
+| ProcessingTime | Journal.ProcessingTime | TimeSpan |
+| SessionTermintedProperly | SessionTermintedProperly | Boolean |
+| SessionTime | Journal.SessionTime | TimeSpan |
+| StartupTime | Journal.StartupTime | TimeSpan |
+| User | Journal.User | String |
+| Version | Journal.RevitVersion | Integer |
+
+## Class JournalLine
+| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | - |
+| Block | JournalLine.Block | Integer |
+| Number | JournalLine.Number | Integer |
+| RawText | Journal.RawText | String |
+| Type | Journal.Type | String |
