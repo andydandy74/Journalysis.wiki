@@ -29,3 +29,9 @@
 | Number | JournalLine.Number | Integer |
 | RawText | Journal.RawText | String |
 | Type | Journal.Type | String |
+
+### Subclass AddinEvent
+| Python Method / Property | Corresponding Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | - |
+| MessageText | JournalAddinEvent.Text | String |
