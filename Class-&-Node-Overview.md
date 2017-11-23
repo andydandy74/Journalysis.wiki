@@ -9,6 +9,7 @@
 | BlockCount | Journal.BlockCount | Integer |
 | Branch | Journal.RevitBranch | String |
 | Build | Journal.RevitBuild | String |
+| ContainsAPIErrors | Journal.ContainsAPIErrors | Boolean |
 | IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
 | LineCount | Journal.LineCount | Integer |
 | Lines | Journal.Lines | JournalLine[]..[] |
