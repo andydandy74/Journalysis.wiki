@@ -14,6 +14,7 @@
 | IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
 | LineCount | Journal.LineCount | Integer |
 | Lines | Journal.Lines | JournalLine[]..[] |
+| Machine | Journal.Machine | String |
 | Path | Journal.Path | String |
 | PlaybackInterrupted | Journal.PlaybackInterrupted | Boolean |
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
