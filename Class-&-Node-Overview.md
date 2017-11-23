@@ -10,6 +10,7 @@
 | Branch | Journal.RevitBranch | String |
 | Build | Journal.RevitBuild | String |
 | ContainsAPIErrors | Journal.ContainsAPIErrors | Boolean |
+| ContainsExceptions | Journal.ContainsExceptions | Boolean |
 | IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
 | LineCount | Journal.LineCount | Integer |
 | Lines | Journal.Lines | JournalLine[]..[] |
