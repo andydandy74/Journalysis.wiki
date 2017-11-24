@@ -36,6 +36,7 @@
 | Machine | Journal.Machine | String |
 | MaxRAMPeak | Journal.MaxRAMPeak | Integer |
 | MaxVMPeak | Journal.MaxRAMPeak | Integer |
+| OSVersion | Journal.OSVersion | String |
 | Path | Journal.Path | String |
 | PlaybackInterrupted | Journal.PlaybackInterrupted | Boolean |
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
