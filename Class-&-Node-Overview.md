@@ -1,6 +1,19 @@
 - <a href="#class-journal">Class Journal</a>
 - <a href="#class-journalline">Class JournalLine</a>
    - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
+   - <a href="#subclass-journalapimessage">Subclass JournalAPIMessage</a>
+   - <a href="#subclass-journalcommand">Subclass JournalCommand</a>
+   - <a href="#subclass-journalcomment">Subclass JournalComment</a>
+   - <a href="#subclass-journaldata">Subclass JournalData</a>
+   - <a href="#subclass-journaldirective">Subclass JournalDirective</a>
+   - <a href="#subclass-journalguiresourceusage">Subclass JournalGUIResourceUsage</a>
+   - <a href="#subclass-journalkeyboardevent">Subclass JournalKeyboardEvent</a>
+   - <a href="#subclass-journalmemorymetrics">Subclass JournalMemoryMetrics</a>
+   - <a href="#subclass-journalmisccommand">Subclass JournalMiscCommand</a>
+   - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
+   - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
+   - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
+- <a href="#other">Other</a>
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
