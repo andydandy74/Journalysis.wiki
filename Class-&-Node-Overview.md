@@ -1,4 +1,6 @@
 - <a href="#class-journal">Class Journal</a>
+- <a href="#class-journalline">Class JournalLine</a>
+   - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
