@@ -1,3 +1,5 @@
+- <a href="#Class Journal">Class Journal</>
+
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
