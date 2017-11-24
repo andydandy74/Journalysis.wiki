@@ -56,14 +56,14 @@
 | Type | Journal.Type | String |
 
 ### Subclass JournalAddinEvent
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | MessageText | JournalAddinEvent.Text | String |
 
 ### Subclass JournalAPIMessage
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property |  Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ _(Inherits from ```JournalLine```)_
 | MessageType | JournalAPIMessage.Type | String |
 
 ### Subclass JournalCommand
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -80,12 +80,12 @@ _(Inherits from ```JournalLine```)_
 | CommandType | JournalCommand.Type | String |
 
 ### Subclass JournalComment
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 No specific methods or properties
 
 ### Subclass JournalData
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ _(Inherits from ```JournalLine```)_
 | Values | JournalData.Values | String[]..[] |
 
 ### Subclass JournalDirective
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ _(Inherits from ```JournalLine```)_
 | Values | JournalDirective.Values | String[]..[] |
 
 ### Subclass JournalGUIResourceUsage
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -110,14 +110,14 @@ _(Inherits from ```JournalLine```)_
 | User | JournalGUIResourceUsage.Used | Integer |
 
 ### Subclass JournalKeyboardEvent
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalKeyboardEvent.Key | String |
 
 ### Subclass JournalMemoryMetrics
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -129,12 +129,12 @@ _(Inherits from ```JournalLine```)_
 | VMUsed | JournalMemoryMetrics.VMUsed | Integer |
 
 ### Subclass JournalMiscCommand
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 No specific methods or properties
 
 ### Subclass JournalMouseEvent
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -142,7 +142,7 @@ _(Inherits from ```JournalLine```)_
 | MouseEventType | JournalMouseEvent.Type | String |
 
 ### Subclass JournalTimeStamp
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ _(Inherits from ```JournalLine```)_
 | TimeStampType | JournalTimeStamp.Type | String |
 
 ### Subclass JournalUIEvent
-_(Inherits from ```JournalLine```)_
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
