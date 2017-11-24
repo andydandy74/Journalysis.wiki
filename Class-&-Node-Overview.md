@@ -14,7 +14,11 @@
 | IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
 | LineCount | Journal.LineCount | Integer |
 | Lines | Journal.Lines | JournalLine[]..[] |
+| MinRAMAvailable | Journal.MinRAMAvailable | Integer |
+| MinVMAvailable | Journal.MinVMAvailable | Integer |
 | Machine | Journal.Machine | String |
+| MaxRAMPeak | Journal.MaxRAMPeak | Integer |
+| MaxVMPeak | Journal.MaxRAMPeak | Integer |
 | Path | Journal.Path | String |
 | PlaybackInterrupted | Journal.PlaybackInterrupted | Boolean |
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
