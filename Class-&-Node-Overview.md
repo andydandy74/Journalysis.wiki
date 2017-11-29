@@ -50,6 +50,8 @@
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | JournalLine |
+| Next() | JournalLine.Next | JournalLine |
+| Previous() | JournalLine.Previous | JournalLine |
 | Block | JournalLine.Block | Integer |
 | Number | JournalLine.Number | Integer |
 | RawText | Journal.RawText | String |
