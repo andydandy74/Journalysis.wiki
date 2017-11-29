@@ -22,6 +22,7 @@
 | GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[]..[] |
 | GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[]..[] |
 | GetLinesByType() | Journal.GetLinesByType | JournalLine[]..[] |
+| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[]..[] |
 | GetLinesByTypes() | Journal.GetLinesByType | JournalLine[]..[] |
 | BlockCount | Journal.BlockCount | Integer |
 | Branch | Journal.RevitBranch | String |
