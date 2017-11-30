@@ -56,6 +56,7 @@
 | Next() | JournalLine.Next | JournalLine |
 | Previous() | JournalLine.Previous | JournalLine |
 | Block | JournalLine.Block | Integer |
+| Journal | JournalLine.Journal | Journal |
 | Number | JournalLine.Number | Integer |
 | RawText | Journal.RawText | String |
 | Type | Journal.Type | String |
