@@ -52,9 +52,13 @@
 | --- | --- | --- |
 | \_\_init\_\_() | - | JournalLine |
 | AllNext() | JournalLine.AllNext | JournalLine[]..[] |
+| AllNextOfType() | JournalLine.AllNextOfType | JournalLine[]..[] |
 | AllPrevious() | JournalLine.AllPrevious | JournalLine[]..[] |
+| AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[]..[] |
 | Next() | JournalLine.Next | JournalLine |
+| NextOfType() | JournalLine.NextOfType | JournalLine |
 | Previous() | JournalLine.Previous | JournalLine |
+| PreviousOfType() | JournalLine.PreviousOfType | JournalLine |
 | Block | JournalLine.Block | Integer |
 | Journal | - | Journal |
 | Number | JournalLine.Number | Integer |
