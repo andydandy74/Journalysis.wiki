@@ -189,6 +189,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | KeyboardShortcuts.ByString | KeyboardShortcuts |
+| CommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | KeyboardShortcutCommand[] |
 | CommandCount| KeyboardShortcuts.CommandCount | Integer |
 | CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
 | Commands | KeyboardShortcuts.Commands | KeyboardShortcutCommand[] |
