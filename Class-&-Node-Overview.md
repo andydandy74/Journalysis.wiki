@@ -196,5 +196,6 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Other
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
+| - | Helpers.AllJournalLineTypes | String[] |
 | - | Journal.LoadedAssemblies | String[] |
 | - | Journal.LoadedModels | String[] |
