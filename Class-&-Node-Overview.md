@@ -19,11 +19,11 @@
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | Journal.ByString | Journal |
-| GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[ ] |
-| GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[ ] |
-| GetLinesByType() | Journal.GetLinesByType | JournalLine[ ] |
-| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[ ] |
-| GetLinesByTypes() | Journal.GetLinesByType | JournalLine[ ] |
+| GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[] |
+| GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[] |
+| GetLinesByType() | Journal.GetLinesByType | JournalLine[] |
+| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
+| GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
 | BlockCount | Journal.BlockCount | Integer |
 | Branch | Journal.RevitBranch | String |
 | Build | Journal.RevitBuild | String |
@@ -31,7 +31,7 @@
 | ContainsExceptions | Journal.ContainsExceptions | Boolean |
 | IsInPlaybackMode | Journal.IsInPlaybackMode | Boolean |
 | LineCount | Journal.LineCount | Integer |
-| Lines | Journal.Lines | JournalLine[ ] |
+| Lines | Journal.Lines | JournalLine[] |
 | MinRAMAvailable | Journal.MinRAMAvailable | Integer |
 | MinVMAvailable | Journal.MinVMAvailable | Integer |
 | Machine | Journal.Machine | String |
@@ -51,12 +51,12 @@
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | JournalLine |
-| AllNext() | JournalLine.AllNext | JournalLine[ ] |
-| AllNextOfType() | JournalLine.AllNextOfType | JournalLine[ ] |
-| AllNextOfTypeAndProperty() | JournalLine.AllNextOfTypeAndProperty | JournalLine[ ] |
-| AllPrevious() | JournalLine.AllPrevious | JournalLine[ ] |
-| AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[ ] |
-| AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | JournalLine[ ] |
+| AllNext() | JournalLine.AllNext | JournalLine[] |
+| AllNextOfType() | JournalLine.AllNextOfType | JournalLine[] |
+| AllNextOfTypeAndProperty() | JournalLine.AllNextOfTypeAndProperty | JournalLine[] |
+| AllPrevious() | JournalLine.AllPrevious | JournalLine[] |
+| AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[] |
+| AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | JournalLine[] |
 | Next() | JournalLine.Next | JournalLine |
 | NextOfType() | JournalLine.NextOfType | JournalLine |
 | NextOfTypeAndProperty() | JournalLine.NextOfTypeAndProperty | JournalLine |
@@ -104,7 +104,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalData.Key | String |
-| Values | JournalData.Values | String[ ] |
+| Values | JournalData.Values | String[] |
 
 ### Subclass JournalDirective
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
@@ -112,7 +112,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalDirective.Key | String |
-| Values | JournalDirective.Values | String[ ] |
+| Values | JournalDirective.Values | String[] |
 
 ### Subclass JournalGUIResourceUsage
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
@@ -152,7 +152,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| Data | JournalMouseEvent.Data | Integer[ ] |
+| Data | JournalMouseEvent.Data | Integer[] |
 | MouseEventType | JournalMouseEvent.Type | String |
 
 ### Subclass JournalTimeStamp
@@ -169,11 +169,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| Data | JournalUIEvent.Data | String[ ] |
+| Data | JournalUIEvent.Data | String[] |
 | UIEventType | JournalUIEvent.Type | String |
 
 ## Other
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| - | Journal.LoadedAssemblies | String[ ] |
-| - | Journal.LoadedModels | String[ ] |
+| - | Journal.LoadedAssemblies | String[] |
+| - | Journal.LoadedModels | String[] |
