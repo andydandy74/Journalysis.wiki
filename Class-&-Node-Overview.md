@@ -53,12 +53,16 @@
 | \_\_init\_\_() | - | JournalLine |
 | AllNext() | JournalLine.AllNext | JournalLine[]..[] |
 | AllNextOfType() | JournalLine.AllNextOfType | JournalLine[]..[] |
+| AllNextOfTypeAndProperty() | JournalLine.AllNextOfTypeAndProperty | JournalLine[]..[] |
 | AllPrevious() | JournalLine.AllPrevious | JournalLine[]..[] |
 | AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[]..[] |
+| AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | JournalLine[]..[] |
 | Next() | JournalLine.Next | JournalLine |
 | NextOfType() | JournalLine.NextOfType | JournalLine |
+| NextOfTypeAndProperty() | JournalLine.NextOfTypeAndProperty | JournalLine |
 | Previous() | JournalLine.Previous | JournalLine |
 | PreviousOfType() | JournalLine.PreviousOfType | JournalLine |
+| PreviousOfTypeAndProperty() | JournalLine.PreviousOfTypeAndProperty | JournalLine |
 | Block | JournalLine.Block | Integer |
 | Journal | - | Journal |
 | Number | JournalLine.Number | Integer |
