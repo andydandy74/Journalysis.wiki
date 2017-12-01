@@ -13,6 +13,8 @@
    - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
    - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
    - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
+- <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
+- <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
 - <a href="#other">Other</a>
 
 ## Class Journal
@@ -171,6 +173,25 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | Data | JournalUIEvent.Data | String[] |
 | UIEventType | JournalUIEvent.Type | String |
+
+## Class KeyboardShortcutCommand
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | KeyboardShortCommand |
+| HasPaths | KeyboardShortCommand.HasPaths | Boolean |
+| HasShortcuts | KeyboardShortCommand.HasShortcuts | Boolean |
+| ID | KeyboardShortCommand.ID | String |
+| Name | KeyboardShortCommand.Name | String |
+| Paths | KeyboardShortCommand.Paths | String[] |
+| Shortcuts | KeyboardShortCommand.Shortcuts | String[] |
+
+## Class KeyboardShortcuts
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | KeyboardShortcuts.ByString | KeyboardShortcuts |
+| CommandCount| KeyboardShortcuts.CommandCount | Integer |
+| CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
+| Commands | KeyboardShortcuts.Commands | KeyboardShortcutCommand[] |
 
 ## Other
 | Python Method / Property | Dynamo Node | Data Type |
