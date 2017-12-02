@@ -27,7 +27,7 @@ The ```JournalAddinEvent.Text``` node extracts the relevant portion of such a li
 WpfWindow(_this,Dynamo).WpfButton(0,RunButton).Click()
 ```
 ### Use cases
-* Identifying when or how often a given addin performed a given action
+* Identify when or how often a given addin performed a given action
 
 ## JournalAPIMessage
 [```JournalAPIMessages```](Class-&-Node-Overview#subclass-journalapimessage) record two types of events: errors and successes.
