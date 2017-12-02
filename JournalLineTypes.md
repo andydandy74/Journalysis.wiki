@@ -1,3 +1,17 @@
+- <a href="#journaladdinevent">JournalAddinEvent</a>
+- <a href="#journalapimessage">JournalAPIMessage</a>
+- <a href="#journalcommand">JournalCommand</a>
+- <a href="#journalcomment">JournalComment</a>
+- <a href="#journaldata">JournalData</a>
+- <a href="#journaldirective">JournalDirective</a>
+- <a href="#journalguiresourceusage">JournalGUIResourceUsage</a>
+- <a href="#journalkeyboardevent">JournalKeyboardEvent</a>
+- <a href="#journalmemorymetrics">JournalMemoryMetrics</a>
+- <a href="#journalmisccommand">JournalMiscCommand</a>
+- <a href="#journalmouseevent">JournalMouseEvent</a>
+- <a href="#journaltimestamp">JournalTimeStamp</a>
+- <a href="#journaluievent">JournalUIEvent</a>
+
 In order to better evaluate journals files, I have classified the journal data into several ```JournalLineTypes``` which share some common characteristics that are described below:
 ## JournalAddinEvent
 Addins can [store information](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
@@ -60,6 +74,32 @@ Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.
 * Identify which addins subscribe to which Revit events
 
 ## JournalCommand
+[```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session.
+
+A typical line looks like this:
+```
+Jrn.Command "SystemMenu" , "Quit the application; prompts to save projects , ID_APP_EXIT"
+```
+The ```JournalCommand.Type``` node extracts the first part of the line, in this example that would be ```SystemMenu```. The type basically describes the context from where the command was entered. Here's a list of types I've seen so far:
+* ```AccelKey``` - typically these are commands like Cancel, Delete or Undo started using your keyboard
+* ```Internal``` - I've mostly seen this for displaying Revit's startup page, but also for some other commands every now and then
+* ```KeyboardShortcut``` - any command started using a keyboard shortcut
+* ```PrintPreviewUI``` - any commands started from print preview
+* ```Ribbon``` - any command started by clicking on a button in the Revit ribbon
+* ```StartupPage``` - any command started by clicking on something on Revit's startup page
+* ```SystemMenu``` - I've only seen this for exiting Revit so far
+
+The ```JournalCommand.Description``` node extracts the second part of the line, in this example that would be ```Quit the application; prompts to save projects```.
+
+The ```JournalCommand.ID``` node extracts the third part of the line, in this example that would be ```ID_APP_EXIT```.
+
+### Use cases
+* Identify (in)frequently used keyboard shortcuts
+* Identify frequently used commands not launched via keyboard shortcut
+* Identify commands that frequently get cancelled
+* Identify commands that are frequently followed by an Undo command
+* Identify models opened/closed
+
 ## JournalComment
 ## JournalData
 ## JournalDirective
