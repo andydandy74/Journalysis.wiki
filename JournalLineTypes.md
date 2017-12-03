@@ -32,7 +32,7 @@ WpfWindow(_this,Dynamo).WpfButton(0,RunButton).Click()
 ## JournalAPIMessage
 [```JournalAPIMessages```](Class-&-Node-Overview#subclass-journalapimessage) record two types of events: errors and successes.
 
-The ```JournalAPIMessage.Type``` node returns either ```Error``` or ```Success``` and can therefore be used for filtering. 
+The ```JournalAPIMessage.Type``` node returns either ```Error``` or ```Success``` and can therefore be used for filtering.
 
 The ```Journal.ContainsAPIErrors``` node can be used for identifying journals that contain API errors.
 ### Errors
@@ -44,7 +44,7 @@ The ```JournalAPIMessage.Text``` node extracts the relevant portion of such a li
 ```
 System.NullReferenceException exception(Object reference not set to an instance of an object.) was thrown from a handler of ViewActivating event. The API event handler was registered by application External Tool (84fae6b4-97fd-4db4-923c-684790d6fe87). Changes made by this handler are going to be discarded.
 ```
-### Success
+### Successes
 Successes are usually only recorded during startup and shutdown of Revit. 
 
 Typical successes during startup:
