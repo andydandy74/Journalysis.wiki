@@ -87,6 +87,7 @@ The ```JournalCommand.Type``` node extracts the first part of the line, in this 
 * ```PrintPreviewUI``` - Any commands started from print preview
 * ```Ribbon``` - Any command started by clicking on a button in the Revit ribbon
 * ```StartupPage``` - Any command started by clicking on something on Revit's startup page
+* ```StatusBar``` - Any command started by clicking on a control in the status bar
 * ```SystemMenu``` - I've only seen this for exiting Revit so far
 
 The ```JournalCommand.Description``` node extracts the second part of the line, in this example that would be ```Quit the application; prompts to save projects```.
