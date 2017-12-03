@@ -1,0 +1,13 @@
+This is a collection of links to articles about journal analysis that I've come across so far:
+* http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-1.html
+* http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-2.html
+* http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-3.html
+* http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-4.html
+* http://revitclinic.typepad.com/my_weblog/2009/10/troubleshooting-startup-delays.html
+* http://revitclinic.typepad.com/my_weblog/2010/03/locate-the-image-file-location-for-the-render-appearance-when-rendering.html
+* http://blog.rodhowarth.com/2011/03/revitjournal-file-analyzerfree-utility.html
+* https://www.revitforum.org/third-party-add-ins-api-r-d/1130-revit-journal-analysis-parsing-program-keyboard-shortcut-use.html
+* http://revitclinic.typepad.com/my_weblog/2011/11/journal-file-parser.html
+* http://insidethefactory.typepad.com/my_weblog/2012/02/visualizing-journals.html
+* https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-read-the-journal-file-Revit.html
+* https://autodeskuniversity.smarteventscloud.com/connect/sessionDetail.ww?SESSION_ID=125158
