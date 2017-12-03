@@ -36,7 +36,7 @@
 | GetStartupTime() | Journal.StartupTime | TimeSpan |
 | IsInPlaybackMode() | Journal.IsInPlaybackMode | Boolean |
 | WasPlaybackInterrupted() | Journal.PlaybackInterrupted | Boolean |
-| WasSessionTerminatedProperly() | SessionTerminatedProperly | Boolean |
+| WasSessionTerminatedProperly() | Journal.SessionTerminatedProperly | Boolean |
 | BlockCount | Journal.BlockCount | Integer |
 | Branch | Journal.RevitBranch | String |
 | Build | Journal.RevitBuild | String |
