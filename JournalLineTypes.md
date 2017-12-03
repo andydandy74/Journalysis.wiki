@@ -12,7 +12,7 @@
 - <a href="#journaltimestamp">JournalTimeStamp</a>
 - <a href="#journaluievent">JournalUIEvent</a>
 
-In order to better evaluate journals files, I have classified the journal data into several ```JournalLineTypes``` which share some common characteristics that are described below:
+In order to better evaluate journals files, I have classified the journal data into several ```JournalLineTypes``` the characteristics of which are described below:
 ## JournalAddinEvent
 Addins can [store information](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
 
