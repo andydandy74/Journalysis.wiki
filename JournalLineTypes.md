@@ -81,12 +81,12 @@ A typical line looks like this:
 Jrn.Command "SystemMenu" , "Quit the application; prompts to save projects , ID_APP_EXIT"
 ```
 The ```JournalCommand.Type``` node extracts the first part of the line, in this example that would be ```SystemMenu```. The type basically describes the context from where the command was entered. Here's a list of types I've seen so far:
-* ```AccelKey``` - typically these are commands like Cancel, Delete or Undo started using your keyboard
+* ```AccelKey``` - Typically these are commands like Cancel, Delete or Undo started using your keyboard
 * ```Internal``` - I've mostly seen this for displaying Revit's startup page, but also for some other commands every now and then
-* ```KeyboardShortcut``` - any command started using a keyboard shortcut
-* ```PrintPreviewUI``` - any commands started from print preview
-* ```Ribbon``` - any command started by clicking on a button in the Revit ribbon
-* ```StartupPage``` - any command started by clicking on something on Revit's startup page
+* ```KeyboardShortcut``` - Any command started using a keyboard shortcut
+* ```PrintPreviewUI``` - Any commands started from print preview
+* ```Ribbon``` - Any command started by clicking on a button in the Revit ribbon
+* ```StartupPage``` - Any command started by clicking on something on Revit's startup page
 * ```SystemMenu``` - I've only seen this for exiting Revit so far
 
 The ```JournalCommand.Description``` node extracts the second part of the line, in this example that would be ```Quit the application; prompts to save projects```.
