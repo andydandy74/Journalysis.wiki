@@ -23,6 +23,7 @@
 | \_\_init\_\_() | Journal.ByString | Journal |
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
+| GetDateTimeByBlock() | Journal.GetDateTimeByBlock | DateTime |
 | GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[] |
 | GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[] |
 | GetLinesByType() | Journal.GetLinesByType | JournalLine[] |
