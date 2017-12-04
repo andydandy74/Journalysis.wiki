@@ -60,6 +60,7 @@
 | AllPrevious() | JournalLine.AllPrevious | JournalLine[] |
 | AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[] |
 | AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | JournalLine[] |
+| GetDateTimeOfBlock() | JournalLine.GetDateTimeOfBlock | DateTime |
 | Next() | JournalLine.Next | JournalLine |
 | NextOfType() | JournalLine.NextOfType | JournalLine |
 | NextOfTypeAndProperty() | JournalLine.NextOfTypeAndProperty | JournalLine |
