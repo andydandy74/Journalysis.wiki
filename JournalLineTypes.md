@@ -154,6 +154,25 @@ The ```JournalDirective.Values``` node extracts the values associated with that 
 ## JournalGUIResourceUsage
 ## JournalKeyboardEvent
 ## JournalMemoryMetrics
+[```JournalMemoryMetrics```](Class-&-Node-Overview#subclass-journalmemorymetrics) are comments that track memory usage.
+
+A typical line looks like this:
+```
+' 0:< ::0:: Delta VM: Avail -52 -> 134217124 MB, Used +5 -> 68 MB, Peak +5 -> 68 MB; RAM: Avail -48 -> 8680 MB, Used +13 -> 148 MB, Peak +13 -> 148 MB 
+```
+
+This data is made available via the following nodes:
+* ```JournalMemoryMetrics.RAMAvailable```, in this example with a value of ```8680 ```
+* ```JournalMemoryMetrics.RAMPeak```, in this example with a value of ```148 ```
+* ```JournalMemoryMetrics.RAMUsed```, in this example with a value of ```148 ```
+* ```JournalMemoryMetrics.VMAvailable```, in this example with a value of ```134217124 ```
+* ```JournalMemoryMetrics.VMPeak```, in this example with a value of ```68 ```
+* ```JournalMemoryMetrics.VMUsed```, in this example with a value of ```68 ```
+
+### Use cases
+* Identify Revit sessions that have run out of memory
+* Monitor memory usage across a session
+
 ## JournalMiscCommand
 ## JournalMouseEvent
 ## JournalTimeStamp
