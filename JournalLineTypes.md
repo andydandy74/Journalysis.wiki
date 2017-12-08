@@ -30,7 +30,7 @@ WpfWindow(_this,Dynamo).WpfButton(0,RunButton).Click()
 * Identify when or how often a given addin performed a given action
 
 ## JournalAPIMessage
-[```JournalAPIMessages```](Class-&-Node-Overview#subclass-journalapimessage) record two types of events: errors and successes.
+[```JournalAPIMessages```](Class-&-Node-Overview#subclass-journalapimessage) are comments that record two types of events: errors and successes.
 
 The ```JournalAPIMessage.Type``` node returns either ```Error``` or ```Success``` and can therefore be used for filtering.
 
@@ -74,7 +74,7 @@ Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.
 * Identify which addins subscribe to which Revit events
 
 ## JournalCommand
-[```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session.
+[```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session. These commands are used in journal playback.
 
 A typical line looks like this:
 ```
@@ -103,6 +103,31 @@ The ```JournalCommand.ID``` node extracts the third part of the line, in this ex
 
 ## JournalComment
 ## JournalData
+[```JournalData```](Class-&-Node-Overview#subclass-journaldata) records various kinds of data that would be used in journal playback. Examples include but are not limited to:
+* Default template
+* Default view discipline
+* Task dialogs and buttons pressed
+* Journal data keys written for/by addins for journal playback
+* Successful API transactions of tools and addins
+
+A typical line looks like this:
+```
+Jrn.Data "TaskDialogResult", "Do you want to save changes to DummyModel_R2016.rfa?", "Yes", "IDYES"
+```
+
+The ```JournalData.Key``` node extracts the key which is the first part of the line, in this example that would be ```TaskDialogResult```.
+
+The ```JournalData.Values``` node extracts the values associated with that key which is the second part of the line, in this example that would be: 
+```
+[0] Do you want to save changes to DummyModel_R2016.rfa?
+[1] Yes
+[2] IDYES
+```
+
+### Use cases
+* Identify opened models
+* Identify certain transactions of addins (e.g. Dynamo graph was run)
+
 ## JournalDirective
 ## JournalGUIResourceUsage
 ## JournalKeyboardEvent
