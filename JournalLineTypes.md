@@ -129,6 +129,28 @@ The ```JournalData.Values``` node extracts the values associated with that key w
 * Identify certain transactions of addins (e.g. Dynamo graph was run)
 
 ## JournalDirective
+[```JournalDirectives```](Class-&-Node-Overview#subclass-journaldirective) mostly record certain Revit settings and can be used in journal playback, too. There is a fixed number of directives that appear during startup and a whole different set of directives that get recorded during the actual Revit session. Examples of startup directives include but are not limited to:
+* Revit version
+* Username
+* Selection options (e.g. can links be selected)
+
+A typical line looks like this:
+```
+Jrn.Directive "Version" , "2017.000", "2.153"
+```
+
+The ```JournalDirective.Key``` node extracts the key which is the first part of the line, in this example that would be ```Version```.
+
+The ```JournalDirective.Values``` node extracts the values associated with that key which is the second part of the line, in this example that would be: 
+```
+[0] 2017.000
+[1] 2.153
+```
+
+### Use cases
+* Identify Revit version
+* Identify user
+
 ## JournalGUIResourceUsage
 ## JournalKeyboardEvent
 ## JournalMemoryMetrics
