@@ -168,6 +168,28 @@ This data is made available via the following nodes:
 * ???
 
 ## JournalKeyboardEvent
+[```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. So far, I've seen records for the following keys:
+* Arrow keys
+* Carriage return (Enter)
+* Escape
+* End
+* Function keys
+* Control
+* Shift
+* Tab
+
+A typical line looks like this:
+```
+Jrn.Key    0 , "VK_DOWN" , 49488
+```
+
+The ```JournalKeyboardEvent.Key``` node extracts the key that was pressed, in this example that would be ```VK_DOWN``` aka down arrow.
+
+I have no idea what the numbers mean, so I didn't include a node for retrieving them.
+
+### Use cases
+* ???
+
 ## JournalMemoryMetrics
 [```JournalMemoryMetrics```](Class-&-Node-Overview#subclass-journalmemorymetrics) are comments that track memory usage.
 
