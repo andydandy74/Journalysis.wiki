@@ -152,6 +152,21 @@ The ```JournalDirective.Values``` node extracts the values associated with that 
 * Identify user
 
 ## JournalGUIResourceUsage
+[```JournalGUIResourceUsage```](Class-&-Node-Overview#subclass-journalguiresourceusage) are comments that track  - surprise - GUI resource usage.
+
+A typical line looks like this:
+```
+' 1:< GUI Resource Usage GDI: Avail 9813, Used 187, User: Used 171
+```
+
+This data is made available via the following nodes:
+* ```JournalGUIResourceUsage.Available```, in this example with a value of ```9813 ```
+* ```JournalGUIResourceUsage.Used```, in this example with a value of ```187 ```
+* ```JournalGUIResourceUsage.User```, in this example with a value of ```171 ```
+
+### Use Cases
+* ???
+
 ## JournalKeyboardEvent
 ## JournalMemoryMetrics
 [```JournalMemoryMetrics```](Class-&-Node-Overview#subclass-journalmemorymetrics) are comments that track memory usage.
