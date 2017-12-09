@@ -168,15 +168,13 @@ This data is made available via the following nodes:
 * ???
 
 ## JournalKeyboardEvent
-[```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. So far, I've seen records for the following keys:
-* Arrow keys
-* Carriage return (Enter)
-* Escape
-* End
-* Function keys
-* Control
-* Shift
-* Tab
+[```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. So far, I've seen records mostly for the following keys:
+* Arrow keys: ```VK_RIGHT```, ```VK_DOWN```, ```VK_LEFT```, ```VK_UP```
+* Carriage return (Enter): ```CR```
+* Function keys: ```VK_F1```, ```VK_F2``` and so on
+* Control: ```VK_CONTROL```
+* Shift: ```VK_SHIFT```
+* Tab: ```Tab```
 
 A typical line looks like this:
 ```
