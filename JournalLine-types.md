@@ -171,6 +171,8 @@ This data is made available via the following nodes:
 * ```JournalGUIResourceUsage.Used```, in this example with a value of ```187 ```
 * ```JournalGUIResourceUsage.User```, in this example with a value of ```171 ```
 
+All nodes return integers so you can use the node output for calculations.
+
 ## JournalKeyboardEvent
 [```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. 
 
@@ -204,6 +206,8 @@ This data is made available via the following nodes:
 * ```JournalMemoryMetrics.VMAvailable```, in this example with a value of ```134217124 ```
 * ```JournalMemoryMetrics.VMPeak```, in this example with a value of ```68 ```
 * ```JournalMemoryMetrics.VMUsed```, in this example with a value of ```68 ```
+
+All nodes return integers so you can use the node output for calculations.
 
 ### Use cases
 * Identify Revit sessions that have run out of memory
