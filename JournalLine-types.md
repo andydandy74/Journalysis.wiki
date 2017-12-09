@@ -14,9 +14,9 @@
 
 In order to better evaluate journals files, I have classified the journal data into several ```JournalLineTypes``` the characteristics of which are described below:
 ## JournalAddinEvent
-Addins can [store information](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
+[```JournalAddinEvent```](Class-&-Node-Overview#subclass-journaladdinevent) contain information that is [stored by addins](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
 
-A typical [```JournalAddinEvent```](Class-&-Node-Overview#subclass-journaladdinevent) looks like this:
+A typical line looks like this:
 ```
 Jrn.AddInEvent "AddInJournaling" , "WpfWindow(_this,Dynamo).WpfButton(0,RunButton).Click()"
 ```
