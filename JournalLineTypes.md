@@ -102,6 +102,14 @@ The ```JournalCommand.ID``` node extracts the third part of the line, in this ex
 * Identify models opened/closed
 
 ## JournalComment
+[```JournalComments```](Class-&-Node-Overview#subclass-journalcomment) are any comments that are **not**:
+* [```JournalAPIMessages```](#journalapimessage)
+* [```JournalGUIResourceUsage```](#journalguiresourceusage)
+* [```JournalMemoryMetrics```](#journalmemorymetrics)
+* [```JournalTimeStamps```](#journaltimestamp)
+
+There is still a lot more data to mine from comments so feel free to create an issue on this repo with your suggestions.
+
 ## JournalData
 [```JournalData```](Class-&-Node-Overview#subclass-journaldata) records various kinds of data that would be used in journal playback. Examples include but are not limited to:
 * Default template
