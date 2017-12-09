@@ -173,20 +173,20 @@ This data is made available via the following nodes:
 * ```JournalGUIResourceUsage.User```, in this example with a value of ```171 ```
 
 ## JournalKeyboardEvent
-[```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. So far, I've seen records mostly for the following keys:
-* Arrow keys: ```VK_RIGHT```, ```VK_DOWN```, ```VK_LEFT```, ```VK_UP```
-* Carriage return (Enter): ```CR```
-* Function keys: ```VK_F1```, ```VK_F2``` and so on
-* Control: ```VK_CONTROL```
-* Shift: ```VK_SHIFT```
-* Tab: ```Tab```
+[```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. 
 
 A typical line looks like this:
 ```
 Jrn.Key    0 , "VK_DOWN" , 49488
 ```
 
-The ```JournalKeyboardEvent.Key``` node extracts the key that was pressed, in this example that would be ```VK_DOWN``` aka down arrow.
+The ```JournalKeyboardEvent.Key``` node extracts the key that was pressed, in this example that would be ```VK_DOWN``` aka down arrow. So far, I've seen records mostly for the following keys:
+* Arrow keys: ```VK_RIGHT```, ```VK_DOWN```, ```VK_LEFT```, ```VK_UP```
+* Carriage return (Enter): ```CR```
+* Function keys: ```VK_F1```, ```VK_F2``` and so on
+* Control: ```VK_CONTROL```
+* Shift: ```VK_SHIFT```
+* Tab: ```Tab```
 
 I have no idea what the numbers mean, so I didn't include a node for retrieving them.
 
@@ -260,6 +260,7 @@ A typical line looks like this:
 ```
 'C 24-Oct-2017 11:45:22.013;   0:< finished recording journal file
 ```
+(This sample line gets recorded as the last line of the journal in a regular Revit session, i.e. no abnormal termination of Revit.)
 
 The first letter of any JournalTimeStamp is its type which can be retrieved with the ```JournalTimeStamp.Type``` node. I've seen three different types: ```C```, ```E``` and ```H```. Unfortunately, I have no idea what those letters stand for.
 
