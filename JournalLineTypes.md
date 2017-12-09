@@ -217,6 +217,20 @@ This data is made available via the following nodes:
 * Monitor memory usage across a session
 
 ## JournalMiscCommand
+[```JournalMiscCommands```](Class-&-Node-Overview#subclass-journalmisccommand) are any items that would be used in journal playback that are **not**:
+* [```JournalAddinEvents```](#journaladdinevent)
+* [```JournalCommands```](#journalcommand)
+* [```JournalData```](#journaldata)
+* [```JournalDirectives```](#journaldirective)
+* [```JournalKeyboardEvents```](#journalkeyboardevent)
+* [```JournalMouseEvents```](#journalmouseevent)
+* [```JournalUIEvents```](#journaluievent)
+
+If you see any ```JournalMiscCommands``` that are not part of the following list, please create an issue on this repo:
+* ```Dim Jrn```
+* ```Set Jrn = CrsJournalScript```
+* ```Jrn.Size        0 ,   2495 ,   1211```
+
 ## JournalMouseEvent
 [```JournalMouseEvents```](Class-&-Node-Overview#subclass-journalmouseevent) record mouse actions in a Revit session and are used in journal playback.
 
