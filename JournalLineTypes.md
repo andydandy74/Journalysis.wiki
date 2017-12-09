@@ -210,6 +210,36 @@ This data is made available via the following nodes:
 
 ## JournalMiscCommand
 ## JournalMouseEvent
+[```JournalMouseEvents```](Class-&-Node-Overview#subclass-journalmouseevent) record mouse actions in a Revit session and are used in journal playback.
+
+A typical line looks like this:
+```
+Jrn.MouseMove    0 ,    552 ,    708
+```
+
+The ```JournalMouseEvent.Type``` node extracts the first part of the line, in this example that would be ```MouseMove```. The type basically describes what type of action was performed with the mouse. Here's a list of types I've seen so far:
+* LButtonDblClk
+* LButtonDown
+* LButtonUp
+* MButtonDblClk
+* MButtonDown
+* MButtonUp
+* MouseMove
+* RButtonDblClk
+* RButtonDown
+* RButtonUp
+* Wheel
+
+The ```JournalMouseEvent.Type``` node extracts the data from the rest of the line, in this example that would be:
+```
+[0] 0
+[1] 552
+[2] 708
+```
+
+### Use cases
+* ???
+
 ## JournalTimeStamp
 [```JournalTimeStamps```](Class-&-Node-Overview#subclass-journaltimestamp) are comments that mark the current time. I am using them to divide the journal into smaller parts which I call blocks. Every JournalTimeStamp marks the beginning of a new block.
 
