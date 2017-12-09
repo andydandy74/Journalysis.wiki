@@ -108,7 +108,7 @@ The ```JournalCommand.ID``` node extracts the third part of the line, in this ex
 * [```JournalMemoryMetrics```](#journalmemorymetrics)
 * [```JournalTimeStamps```](#journaltimestamp)
 
-There is still a lot more data to mine from comments so feel free to create an issue on this repo with your suggestions.
+There is still a lot more data to mine from comments so feel free to create an [issue[(https://github.com/andydandy74/Journalysis/issues) on this repo with your suggestions.
 
 ## JournalData
 [```JournalData```](Class-&-Node-Overview#subclass-journaldata) records various kinds of data that would be used in journal playback. Examples include but are not limited to:
@@ -172,9 +172,6 @@ This data is made available via the following nodes:
 * ```JournalGUIResourceUsage.Used```, in this example with a value of ```187 ```
 * ```JournalGUIResourceUsage.User```, in this example with a value of ```171 ```
 
-### Use cases
-* ???
-
 ## JournalKeyboardEvent
 [```JournalKeyboardEvents```](Class-&-Node-Overview#subclass-journalkeyboardevent) record special keys pressed in a Revit session and are used in journal playback. So far, I've seen records mostly for the following keys:
 * Arrow keys: ```VK_RIGHT```, ```VK_DOWN```, ```VK_LEFT```, ```VK_UP```
@@ -192,9 +189,6 @@ Jrn.Key    0 , "VK_DOWN" , 49488
 The ```JournalKeyboardEvent.Key``` node extracts the key that was pressed, in this example that would be ```VK_DOWN``` aka down arrow.
 
 I have no idea what the numbers mean, so I didn't include a node for retrieving them.
-
-### Use cases
-* ???
 
 ## JournalMemoryMetrics
 [```JournalMemoryMetrics```](Class-&-Node-Overview#subclass-journalmemorymetrics) are comments that track memory usage.
@@ -226,7 +220,7 @@ This data is made available via the following nodes:
 * [```JournalMouseEvents```](#journalmouseevent)
 * [```JournalUIEvents```](#journaluievent)
 
-If you see any ```JournalMiscCommands``` that are not part of the following list, please create an issue on this repo:
+If you see any ```JournalMiscCommands``` that are not part of the following list, please create an [issue](https://github.com/andydandy74/Journalysis/issues) on this repo:
 * ```Dim Jrn```
 * ```Set Jrn = CrsJournalScript```
 * ```Jrn.Size        0 ,   2495 ,   1211```
@@ -258,9 +252,6 @@ The ```JournalMouseEvent.Type``` node extracts the data from the rest of the lin
 [1] 552
 [2] 708
 ```
-
-### Use cases
-* ???
 
 ## JournalTimeStamp
 [```JournalTimeStamps```](Class-&-Node-Overview#subclass-journaltimestamp) are comments that mark the current time. I am using them to divide the journal into smaller parts which I call blocks. Every JournalTimeStamp marks the beginning of a new block.
