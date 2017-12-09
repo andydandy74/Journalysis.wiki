@@ -164,7 +164,7 @@ This data is made available via the following nodes:
 * ```JournalGUIResourceUsage.Used```, in this example with a value of ```187 ```
 * ```JournalGUIResourceUsage.User```, in this example with a value of ```171 ```
 
-### Use Cases
+### Use cases
 * ???
 
 ## JournalKeyboardEvent
@@ -191,4 +191,20 @@ This data is made available via the following nodes:
 ## JournalMiscCommand
 ## JournalMouseEvent
 ## JournalTimeStamp
+[```JournalTimeStamps```](Class-&-Node-Overview#subclass-journaltimestamp) are comments that mark the current time. I am using them to divide the journal into smaller parts which I call blocks. Every JournalTimeStamp marks the beginning of a new block.
+
+A typical line looks like this:
+```
+'C 24-Oct-2017 11:45:22.013;   0:< finished recording journal file
+```
+
+The first letter of any JournalTimeStamp is its type which can be retrieved with the ```JournalTimeStamp.Type``` node. I've seen three different types: ```C```, ```E``` and ```H```. Unfortunately, I have no idea what those letters stand for.
+
+The timestamp itself can be retrieved with the ```JournalTimeStamp.DateTime``` node. Use Dynamo's OOTB node ```TimeSpan.ByDateDifference``` to calculate the delta between two timestamps or just subtract one from the other in a Python node.
+
+Some JournalTimeStamps also contain a message which can be retrieved with the ```JournalTimeStamp.Description``` node. So far, I've only seen this for type ```C```. In the above example the node would return ```finished recording journal file```.
+
+### Use cases
+* Measure time between certain events (e.g. opening and closing a model)
+
 ## JournalUIEvent
