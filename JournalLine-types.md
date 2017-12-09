@@ -14,7 +14,7 @@
 
 In order to better evaluate journals files, I have classified the journal data into several ```JournalLineTypes``` the characteristics of which are described below:
 ## JournalAddinEvent
-[```JournalAddinEvent```](Class-&-Node-Overview#subclass-journaladdinevent) contain information that is [stored by addins](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
+[```JournalAddinEvents```](Class-&-Node-Overview#subclass-journaladdinevent) contain information that is [stored by addins](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
 
 A typical line looks like this:
 ```
