@@ -247,6 +247,7 @@ The ```JournalMouseEvent.Type``` node extracts the first part of the line, in th
 * RButtonDblClk
 * RButtonDown
 * RButtonUp
+* Scroll
 * Wheel
 
 The ```JournalMouseEvent.Type``` node extracts the data from the rest of the line, in this example that would be:
