@@ -275,3 +275,32 @@ Some JournalTimeStamps also contain a message which can be retrieved with the ``
 * Measure time between certain events (e.g. opening and closing a model)
 
 ## JournalUIEvent
+[```JournalUIEvents```](Class-&-Node-Overview#subclass-journaluievent) record any interactions with the Revit user interface and are used in journal playback.
+
+A typical line looks like this:
+```
+Jrn.RibbonEvent "Execute external command:CustomCtrl_%CustomCtrl_%Add-Ins%Visual Programming%Dynamo 1.3:Dynamo.Applications.DynamoRevit"
+```
+The ```JournalUIEvent.Type``` node extracts the first part of the line, in this example that would be ```RibbonEvent```. The type basically describes the context from where the command was entered. Here's a list of types I've seen so far:
+* ```Activate``` - Making a view the active view?
+* ```AppButtonEvent``` - Closing or opening the Revit menu
+* ```Browser``` - Interactions with the project browser
+* ```Close``` - Closing a view
+* ```ComboBox``` - Interactions with combo boxes in dialogs
+* ```Edit``` - Interactions with text fields in dialogs
+* ```Grid``` - ???
+* ```ListBox``` - Interactions with drop-down lists in dialogs
+* ```PropertiesPalette``` - Activating or leaving the properties palette
+* ```PushButton``` - Interactions with buttons in dialogs
+* ```RadioButton``` - Interactions with buttons in dialogs
+* ```RibbonEvent``` - Interactions with elements in the ribbon
+* ```SliderCtrl``` - Interactions with buttons in dialogs
+* ```TabCtrl``` - Interactions with tabs in dialogs
+* ```TreeCtrl``` - Interactions with tree view elements in dialogs
+
+The ```JournalUIEvent.Data``` node extracts all of the data from the second part of the line, in this example that would be: 
+```
+[0] Execute external command
+[1] CustomCtrl_%CustomCtrl_%Add-Ins%Visual Programming%Dynamo 1.3
+[2] Dynamo.Applications.DynamoRevit
+```
