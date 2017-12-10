@@ -15,7 +15,7 @@
    - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
 - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
-- <a href="#other">Other</a>
+- <a href="#helpers">Helpers</a>
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
