@@ -304,3 +304,8 @@ The ```JournalUIEvent.Data``` node extracts all of the data from the second part
 [1] CustomCtrl_%CustomCtrl_%Add-Ins%Visual Programming%Dynamo 1.3
 [2] Dynamo.Applications.DynamoRevit
 ```
+
+### Use cases
+* Identify when an addin was started
+* Identify when a document was closed
+* Identify various interactions with dialogs
