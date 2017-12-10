@@ -289,6 +289,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```CheckBox``` - Interactions with check boxes in dialogs
 * ```Close``` - Closing a view
 * ```ComboBox``` - Interactions with combo boxes in dialogs
+* ```DropFiles``` - Files loaded via drag and drop
 * ```Edit``` - Interactions with text fields in dialogs
 * ```Grid``` - ???
 * ```ListBox``` - Interactions with drop-down lists in dialogs
