@@ -24,6 +24,7 @@
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
 | GetDateTimeByBlock() | Journal.GetDateTimeByBlock | DateTime |
+| GetDateTimeByBlocks() | Journal.GetDateTimeByBlock | DateTime[] |
 | GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[] |
 | GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[] |
 | GetLinesByType() | Journal.GetLinesByType | JournalLine[] |
