@@ -198,13 +198,12 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
 | Commands | KeyboardShortcuts.Commands | KeyboardShortcutCommand[] |
 
-## Other
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| - | Helpers.AllJournalAPIMessageTypes | String[] |
-| - | Helpers.AllJournalCommandTypes | String[] |
-| - | Helpers.AllJournalLineTypes | String[] |
-| - | Helpers.AllJournalMouseEventTypes | String[] |
-| - | Helpers.AllJournalTimeStampTypes | String[] |
-| - | Helpers.AllJournalUIEventTypes | String[] |
-| - | Journal.LoadedModels | String[] |
+## Helpers
+| Dynamo Node | Data Type |
+| --- | --- |
+| Helpers.AllJournalAPIMessageTypes | String[] |
+| Helpers.AllJournalCommandTypes | String[] |
+| Helpers.AllJournalLineTypes | String[] |
+| Helpers.AllJournalMouseEventTypes | String[] |
+| Helpers.AllJournalTimeStampTypes | String[] |
+| Helpers.AllJournalUIEventTypes | String[] |
