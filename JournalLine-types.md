@@ -286,6 +286,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```Activate``` - Making a view the active view?
 * ```AppButtonEvent``` - Closing or opening the Revit menu
 * ```Browser``` - Interactions with the project browser
+* ```CheckBox``` - Interactions with check boxes in dialogs
 * ```Close``` - Closing a view
 * ```ComboBox``` - Interactions with combo boxes in dialogs
 * ```Edit``` - Interactions with text fields in dialogs
