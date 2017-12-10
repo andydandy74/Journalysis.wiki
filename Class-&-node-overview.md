@@ -30,6 +30,7 @@
 | GetLinesByType() | Journal.GetLinesByType | JournalLine[] |
 | GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
 | GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
+| GetLoadedAssemblies() | Journal.LoadedAssemblies | String[] |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
@@ -206,5 +207,4 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | - | Helpers.AllJournalMouseEventTypes | String[] |
 | - | Helpers.AllJournalTimeStampTypes | String[] |
 | - | Helpers.AllJournalUIEventTypes | String[] |
-| - | Journal.LoadedAssemblies | String[] |
 | - | Journal.LoadedModels | String[] |
