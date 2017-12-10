@@ -73,7 +73,7 @@ Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.
 * Identify which addins subscribe to which Revit events
 
 ## JournalCommand
-[```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session. These commands are used in journal playback.
+[```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session. These commands are used in journal playback. Note that only commands with a built-in command id (e.g. ```ID_VIEW_CATEGORY_VISIBILITY```) are recorded here. For addin commands, have a look at [```JournalUIEvents```](#journaluievent) instead.
 
 A typical line looks like this:
 ```
