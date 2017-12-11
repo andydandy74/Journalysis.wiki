@@ -14,6 +14,6 @@ So you would usually start by creating ```Journal``` objects and ```KeyboardShor
 
 Furthermore, ```Journals``` are structured into blocks. Each block starts with a ```JournalTimeStamp``` (except block 0). Each ```JournalLine``` knows its block. 
 
-```JournalLines``` are further classified into different types, each type is represented by a separate subclass (see [JournalLine types](JournalLine-types) for more details.
+```JournalLines``` are further classified into different types, each type is represented by a separate subclass (see [JournalLine types](JournalLine-types) for more details).
 
 Any nodes that retrieve object attributes are classified as ```Query``` nodes. Any nodes that call methods defined in the respective object (even though those methods usually do not alter the object and simply perform a query of their own) are classified as ```Actions``` nodes.
