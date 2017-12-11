@@ -298,6 +298,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```PropertiesPalette``` - Activating or leaving the properties palette
 * ```PushButton``` - Interactions with buttons in dialogs
 * ```RadioButton``` - Interactions with buttons in dialogs
+* ```Restore``` - Restoring a minimized view
 * ```RibbonEvent``` - Interactions with elements in the ribbon
 * ```SliderCtrl``` - Interactions with buttons in dialogs
 * ```TabCtrl``` - Interactions with tabs in dialogs
