@@ -291,7 +291,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```ComboBox``` - Interactions with combo boxes in dialogs
 * ```DropFiles``` - Files loaded via drag and drop
 * ```Edit``` - Interactions with text fields in dialogs
-* ```Grid``` - ???
+* ```Grid``` - Interactions with table-like dialogs (e.g. compound structures etc.)
 * ```ListBox``` - Interactions with drop-down lists in dialogs
 * ```Maximize``` - Maximizing a view
 * ```Minimize``` - Minimizing a view
@@ -304,6 +304,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```SliderCtrl``` - Interactions with buttons in dialogs
 * ```TabCtrl``` - Interactions with tabs in dialogs
 * ```TreeCtrl``` - Interactions with tree view elements in dialogs
+* ```WidgetEvent``` - Interactions with elements in the material editor
 
 The ```JournalUIEvent.Data``` node extracts all of the data from the second part of the line, in this example that would be: 
 ```
