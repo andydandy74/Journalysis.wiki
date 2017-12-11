@@ -300,6 +300,7 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```RadioButton``` - Interactions with buttons in dialogs
 * ```Restore``` - Restoring a minimized view
 * ```RibbonEvent``` - Interactions with elements in the ribbon
+* ```SBTrayAction``` - Starting the filter from the status bar
 * ```SliderCtrl``` - Interactions with buttons in dialogs
 * ```TabCtrl``` - Interactions with tabs in dialogs
 * ```TreeCtrl``` - Interactions with tree view elements in dialogs
