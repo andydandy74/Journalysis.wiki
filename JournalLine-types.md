@@ -293,6 +293,8 @@ The ```JournalUIEvent.Type``` node extracts the first part of the line, in this 
 * ```Edit``` - Interactions with text fields in dialogs
 * ```Grid``` - ???
 * ```ListBox``` - Interactions with drop-down lists in dialogs
+* ```Maximize``` - Maximizing a view
+* ```Minimize``` - Minimizing a view
 * ```PropertiesPalette``` - Activating or leaving the properties palette
 * ```PushButton``` - Interactions with buttons in dialogs
 * ```RadioButton``` - Interactions with buttons in dialogs
