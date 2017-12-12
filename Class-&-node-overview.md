@@ -38,6 +38,7 @@
 | GetSessionTime() | Journal.SessionTime | TimeSpan |
 | GetStartupTime() | Journal.StartupTime | TimeSpan |
 | IsInPlaybackMode() | Journal.IsInPlaybackMode | Boolean |
+| StripComments() | Journal.StripComments | String |
 | WasPlaybackInterrupted() | Journal.PlaybackInterrupted | Boolean |
 | WasSessionTerminatedProperly() | Journal.SessionTerminatedProperly | Boolean |
 | BlockCount | Journal.BlockCount | Integer |
