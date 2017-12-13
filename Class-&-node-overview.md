@@ -33,7 +33,7 @@
 | GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
 | GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
 | GetLoadedAssemblies() | Journal.LoadedAssemblies | String[] |
-| GetLoadedModels() | Journal.LoadedModels | LoadedModel[] |
+| - | Journal.LoadedModels | LoadedModel[] |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
