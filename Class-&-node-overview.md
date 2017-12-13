@@ -227,3 +227,4 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Helpers.AllJournalMouseEventTypes | String[] |
 | Helpers.AllJournalTimeStampTypes | String[] |
 | Helpers.AllJournalUIEventTypes | String[] |
+| Helpers.AllLoadedModelEventTypes | String[] |
