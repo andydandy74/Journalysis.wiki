@@ -15,6 +15,8 @@
    - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
 - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
+- <a href="#class-loadedmodel">Class LoadedModel</a>
+- <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
 - <a href="#helpers">Helpers</a>
 
 ## Class Journal
@@ -205,6 +207,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | \_\_init\_\_() | - | LoadedModel |
 | Events | LoadedModel.Events | LoadedModelEvent[] |
+| Journal | LoadedModel.Journal | Journal |
 | Path | LoadedModel.Path | String |
 
 ## Class LoadedModelEvent
