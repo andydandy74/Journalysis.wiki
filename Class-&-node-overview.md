@@ -31,6 +31,7 @@
 | GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
 | GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
 | GetLoadedAssemblies() | Journal.LoadedAssemblies | String[] |
+| GetLoadedModels() | Journal.LoadedModels | LoadedModel[] |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
@@ -198,6 +199,21 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | CommandCount| KeyboardShortcuts.CommandCount | Integer |
 | CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
 | Commands | KeyboardShortcuts.Commands | KeyboardShortcutCommand[] |
+
+## Class LoadedModel
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | LoadedModel |
+| Events | LoadedModel.Events | LoadedModelEvent[] |
+| Path | LoadedModel.Path | String |
+
+## Class LoadedModelEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | LoadedModelEvent |
+| DateTime | LoadedModelEvent.DateTime | DateTime |
+| JournalLine | LoadedModelEvent.JournalLine | JournalLine |
+| Type | LoadedModelEvent.Type | String |
 
 ## Helpers
 | Dynamo Node | Data Type |
