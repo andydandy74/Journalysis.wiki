@@ -215,7 +215,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | \_\_init\_\_() | - | LoadedModelEvent |
 | DateTime | LoadedModelEvent.DateTime | DateTime |
-| JournalLine | LoadedModelEvent.JournalLine | JournalLine |
+| JournalLine | - | JournalLine |
 | Type | LoadedModelEvent.Type | String |
 
 ## Helpers
