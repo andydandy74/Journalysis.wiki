@@ -207,7 +207,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | \_\_init\_\_() | - | LoadedModel |
 | Events | LoadedModel.Events | LoadedModelEvent[] |
-| Journal | LoadedModel.Journal | Journal |
+| Journal | - | Journal |
 | Path | LoadedModel.Path | String |
 
 ## Class LoadedModelEvent
