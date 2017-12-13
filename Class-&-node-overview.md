@@ -33,7 +33,6 @@
 | GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
 | GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
 | GetLoadedAssemblies() | Journal.LoadedAssemblies | String[] |
-| - | Journal.LoadedModels | LoadedModel[] |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
@@ -55,6 +54,7 @@
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
 | User | Journal.User | String |
 | Version | Journal.RevitVersion | Integer |
+| - | Journal.LoadedModels | LoadedModel[] |
 
 ## Class JournalLine
 | Python Method / Property | Dynamo Node | Data Type |
