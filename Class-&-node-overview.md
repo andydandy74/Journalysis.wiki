@@ -2,6 +2,7 @@
 - <a href="#class-journalline">Class JournalLine</a>
    - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
    - <a href="#subclass-journalapimessage">Subclass JournalAPIMessage</a>
+   - <a href="#subclass-journalbasicfileinfo">Subclass JournalBasicFileInfo</a>
    - <a href="#subclass-journalcommand">Subclass JournalCommand</a>
    - <a href="#subclass-journalcomment">Subclass JournalComment</a>
    - <a href="#subclass-journaldata">Subclass JournalData</a>
@@ -93,6 +94,16 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | MessageText | JournalAPIMessage.Text | String |
 | MessageType | JournalAPIMessage.Type | String |
+
+### Subclass JournalBasicFileInfo
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
+
+| Python Method / Property |  Dynamo Node | Data Type |
+| --- | --- | --- |
+| CentralModelPath | - | String |
+| LastSavedPathPath | - | String |
+| Locale | - | String |
+| Worksharing | - | String |
 
 ### Subclass JournalCommand
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
