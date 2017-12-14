@@ -206,6 +206,8 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | LoadedModel |
+| GetVersion() | LoadedModel.Version | String |
+| GetVersionHistory() | LoadedModel.VersionHistory | String[] |
 | NormalizePath() | - | String |
 | Events | LoadedModel.Events | LoadedModelEvent[] |
 | Journal | - | Journal |
