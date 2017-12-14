@@ -1,5 +1,6 @@
 - <a href="#journaladdinevent">JournalAddinEvent</a>
 - <a href="#journalapimessage">JournalAPIMessage</a>
+- <a href="#journalbasicfileinfo">JournalBasicFileInfo</a>
 - <a href="#journalcommand">JournalCommand</a>
 - <a href="#journalcomment">JournalComment</a>
 - <a href="#journaldata">JournalData</a>
@@ -72,6 +73,8 @@ Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.
 * Extract a list of loaded assemblies (i.e. DLLs)
 * Identify which addins subscribe to which Revit events
 
+## JournalBasicFileInfo
+
 ## JournalCommand
 [```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session. These commands are used in journal playback. Note that only commands with a built-in command id (e.g. ```ID_VIEW_CATEGORY_VISIBILITY```) are recorded here. For addin commands, have a look at [```JournalUIEvents```](#journaluievent) instead.
 
@@ -103,6 +106,7 @@ The ```JournalCommand.ID``` node extracts the third part of the line, in this ex
 ## JournalComment
 [```JournalComments```](Class-&-Node-Overview#subclass-journalcomment) are any comments that are **not**:
 * [```JournalAPIMessages```](#journalapimessage)
+* [```JournalBasicFileInfo```](#journalbasicfileinfo)
 * [```JournalGUIResourceUsage```](#journalguiresourceusage)
 * [```JournalMemoryMetrics```](#journalmemorymetrics)
 * [```JournalTimeStamps```](#journaltimestamp)
