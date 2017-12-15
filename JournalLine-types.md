@@ -74,6 +74,21 @@ Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.
 * Identify which addins subscribe to which Revit events
 
 ## JournalBasicFileInfo
+[```JournalBasicFileInfo```](Class-&-Node-Overview#subclass-journalbasicfileinfo) are comments that provide information on the active project.
+
+A typical line looks like this:
+```
+' [Jrn.BasicFileInfo] Rvt.Attr.Worksharing: Central Rvt.Attr.UserName:  Rvt.Attr.CentralModelPath: SOMEPATH\MODELNAME.rvt Rvt.Attr.RevitBuildVersion: Autodesk Revit 2017 (Build: 20170419_0315(x64)) Rvt.Attr.LastSavePath: SOMEPATH\MODELNAME.rvt Rvt.Attr.ProjectSpark: notProjectSpark Rvt.Attr.LocaleWhenSaved: ENU 
+```
+
+Most of this data is made available via the following nodes:
+* ```JournalBasicFileInfo.CentralModelPath```, in this example with a value of ```SOMEPATH\MODELNAME.rvt```
+* ```JournalBasicFileInfo.LastSavePath```, in this example with a value of ```SOMEPATH\MODELNAME.rvt```
+* ```JournalBasicFileInfo.Locale```, in this example with a value of ```ENU```
+* ```JournalBasicFileInfo.Worksharing```, in this example with a value of ```Central``` (other possible values are ```Local``` and ```Not enabled```)
+
+### Use cases
+* Retrieve information on active model
 
 ## JournalCommand
 [```JournalCommands```](Class-&-Node-Overview#subclass-journalcommand) record any commands executed during a Revit session. These commands are used in journal playback. Note that only commands with a built-in command id (e.g. ```ID_VIEW_CATEGORY_VISIBILITY```) are recorded here. For addin commands, have a look at [```JournalUIEvents```](#journaluievent) instead.
