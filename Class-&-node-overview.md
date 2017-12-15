@@ -101,7 +101,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property |  Dynamo Node | Data Type |
 | --- | --- | --- |
 | CentralModelPath | - | String |
-| LastSavedPathPath | - | String |
+| LastSavePath | - | String |
 | Locale | - | String |
 | Worksharing | - | String |
 
