@@ -19,3 +19,5 @@ Furthermore, ```Journals``` are structured into blocks. Each block starts with a
 ```JournalLines``` are further classified into different types, each type is represented by a separate subclass (see [JournalLine types](JournalLine-types) for more details).
 
 Any nodes that retrieve object attributes are classified as ```Query``` nodes. Any nodes that call methods defined in the respective object (even though those methods usually do not alter the object and simply perform a query of their own) are classified as ```Actions``` nodes.
+
+All nodes are designed to operate on singletons as well as 1D lists. For anything else use Dynamo's list@level fuctionality.
