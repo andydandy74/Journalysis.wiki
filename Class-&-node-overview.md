@@ -101,10 +101,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property |  Dynamo Node | Data Type |
 | --- | --- | --- |
-| CentralModelPath | - | String |
-| LastSavePath | - | String |
-| Locale | - | String |
-| Worksharing | - | String |
+| CentralModelPath | JournalBasicFileInfo.CentralModelPath | String |
+| FileName | JournalBasicFileInfo.FileName | String |
+| LastSavePath | JournalBasicFileInfo.LastSavePath | String |
+| Locale | JournalBasicFileInfo.Locale | String |
+| Worksharing | JournalBasicFileInfo.Worksharing | String |
 
 ### Subclass JournalCommand
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
