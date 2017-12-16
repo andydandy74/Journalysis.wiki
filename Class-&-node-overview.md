@@ -1,3 +1,4 @@
+- <a href="#helpers">Helpers</a>
 - <a href="#class-journal">Class Journal</a>
 - <a href="#class-journalline">Class JournalLine</a>
    - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
@@ -18,7 +19,17 @@
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
 - <a href="#class-loadedmodel">Class LoadedModel</a>
 - <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
-- <a href="#helpers">Helpers</a>
+
+## Helpers
+| Dynamo Node | Data Type |
+| --- | --- |
+| Helpers.AllJournalAPIMessageTypes | String[] |
+| Helpers.AllJournalCommandTypes | String[] |
+| Helpers.AllJournalLineTypes | String[] |
+| Helpers.AllJournalMouseEventTypes | String[] |
+| Helpers.AllJournalTimeStampTypes | String[] |
+| Helpers.AllJournalUIEventTypes | String[] |
+| Helpers.AllLoadedModelEventTypes | String[] |
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
@@ -26,6 +37,7 @@
 | \_\_init\_\_() | Journal.ByString | Journal |
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
+| GetDate() | Journal.Date | DateTime |
 | GetDateTimeByBlock() | Journal.GetDateTimeByBlock | DateTime |
 | GetDateTimeByBlocks() | Journal.GetDateTimeByBlock | DateTime[] |
 | GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[] |
@@ -231,14 +243,3 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | DateTime | LoadedModelEvent.DateTime | DateTime |
 | JournalLine | - | JournalLine |
 | Type | LoadedModelEvent.Type | String |
-
-## Helpers
-| Dynamo Node | Data Type |
-| --- | --- |
-| Helpers.AllJournalAPIMessageTypes | String[] |
-| Helpers.AllJournalCommandTypes | String[] |
-| Helpers.AllJournalLineTypes | String[] |
-| Helpers.AllJournalMouseEventTypes | String[] |
-| Helpers.AllJournalTimeStampTypes | String[] |
-| Helpers.AllJournalUIEventTypes | String[] |
-| Helpers.AllLoadedModelEventTypes | String[] |
