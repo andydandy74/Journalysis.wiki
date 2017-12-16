@@ -83,7 +83,7 @@ A typical line looks like this:
 
 Most of this data is made available via the following nodes:
 * ```JournalBasicFileInfo.CentralModelPath```, in this example with a value of ```SOMEPATH\MODELNAME.rvt```
-* ```JournalBasicFileInfo.LastSavePath```, in this example with a value of ```SOMEPATH\MODELNAME.rvt```
+* ```JournalBasicFileInfo.LastSavePath```, in this example with a value of ```SOMEPATH\MODELNAME.rvt``` (The file name itself can be extracted by using ```JournalBasicFileInfo.FileName```)
 * ```JournalBasicFileInfo.Locale```, in this example with a value of ```ENU```
 * ```JournalBasicFileInfo.Worksharing```, in this example with a value of ```Central``` (other possible values are ```Local``` and ```Not enabled```)
 
