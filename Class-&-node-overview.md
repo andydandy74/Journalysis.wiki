@@ -222,6 +222,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | GetVersionHistory() | LoadedModel.VersionHistory | String[] |
 | NormalizePath() | - | String |
 | Events | LoadedModel.Events | LoadedModelEvent[] |
+| FileName | LoadedModel.FileName | String |
 | Journal | - | Journal |
 | Path | LoadedModel.Path | String |
 
@@ -230,7 +231,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | \_\_init\_\_() | - | LoadedModelEvent |
 | DateTime | LoadedModelEvent.DateTime | DateTime |
-| JournalLine | - | JournalLine |
+| JournalLine | LoadedModelEvent.JournalLine | JournalLine |
 | Type | LoadedModelEvent.Type | String |
 
 ## Helpers
