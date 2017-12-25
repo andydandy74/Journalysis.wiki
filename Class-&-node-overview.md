@@ -93,6 +93,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property |  Dynamo Node | Data Type |
 | --- | --- | --- |
+| IsError | JournalAPIMessage.IsError | Boolean |
 | MessageText | JournalAPIMessage.Text | String |
 | MessageType | JournalAPIMessage.Type | String |
 
