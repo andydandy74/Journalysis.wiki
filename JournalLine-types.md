@@ -32,33 +32,24 @@ WpfWindow(_this,Dynamo).WpfButton(0,RunButton).Click()
 ## JournalAPIMessage
 [```JournalAPIMessages```](Class-&-Node-Overview#subclass-journalapimessage) are comments that record two types of events: errors and successes.
 
-The ```JournalAPIMessage.Type``` node returns either ```Error``` or ```Success``` and can therefore be used for filtering.
+The ```JournalAPIMessage.IsError``` node returns either ```True``` or ```False``` and can therefore be used for filtering.
 
 The ```Journal.ContainsAPIErrors``` node can be used for identifying journals that contain API errors.
-### Errors
-A typical error looks like this:
-```
- ' 3:< API_ERROR {  System.NullReferenceException exception(Object reference not set to an instance of an object.) was thrown from a handler of ViewActivating event. The API event handler was registered by application External Tool (84fae6b4-97fd-4db4-923c-684790d6fe87). Changes made by this handler are going to be discarded. }
-```
-The ```JournalAPIMessage.Text``` node extracts the relevant portion of such a line, in this example that would be:
-```
-System.NullReferenceException exception(Object reference not set to an instance of an object.) was thrown from a handler of ViewActivating event. The API event handler was registered by application External Tool (84fae6b4-97fd-4db4-923c-684790d6fe87). Changes made by this handler are going to be discarded.
-```
-### Successes
-Successes are mostly recorded during startup and shutdown of Revit. 
 
-Typical successes during startup:
-* Registering an external service or server
-* Loading an addin
-* Registering an event subscription by an addin
-* Creating ribbon buttons
-* Replacing built-in commands with custom implementations
+The ```JournalAPIMessage.Type``` node classifies the message type. Here's a list of types I've seen so far:
+* AddedPushbutton
+* Exception
+* RegisteredExternalServer
+* RegisteredExternalService
+* RegisteringCommandEvent
+* RegisteringEvent
+* ReplacingCommandID
+* RestoringCommandID
+* StartingExternalApp
+* StartingExternalDBApp
+* UnregisteringEvent
 
-Typical successes during shutdown:
-* Unregistering an event subscription by an addin
-* Restoring built-in command implementations
-
-A typical success looks like this:
+A typical line looks like this:
 ```
 ' 0:< API_SUCCESS { Added pushbutton Id: 6404, name: , text: Dynamo 1.3, class: Dynamo.Applications.DynamoRevit, assembly: C:\Program Files\Dynamo\Dynamo Revit\1.3\Revit_2016\DynamoRevitDS.dll } 
 ```
