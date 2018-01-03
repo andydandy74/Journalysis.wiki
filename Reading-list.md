@@ -5,6 +5,7 @@ This is a collection of links to articles about journal analysis that I've come 
 * http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-4.html
 * http://revitclinic.typepad.com/my_weblog/2009/10/troubleshooting-startup-delays.html
 * http://revitclinic.typepad.com/my_weblog/2010/03/locate-the-image-file-location-for-the-render-appearance-when-rendering.html
+* http://revitclinic.typepad.com/my_weblog/2010/05/worksharing-log-file-tips.html
 * http://blog.rodhowarth.com/2011/03/revitjournal-file-analyzerfree-utility.html
 * https://www.revitforum.org/third-party-add-ins-api-r-d/1130-revit-journal-analysis-parsing-program-keyboard-shortcut-use.html
 * http://revitclinic.typepad.com/my_weblog/2011/11/journal-file-parser.html
