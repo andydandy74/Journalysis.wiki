@@ -256,7 +256,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Class SyncEvent
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | SyncEvent |
+| \_\_init\_\_() | - | <a href="#class-syncevent">SyncEvent</a> |
 | Duration | SyncEvent.Duration | TimeSpan |
 | End | SyncEvent.End | DateTime |
 | Start | SyncEvent.Start | DateTime |
@@ -264,34 +264,34 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Class WorksharingEvent
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | WorksharingEvent |
+| \_\_init\_\_() | - | <a href="#class-worksharingevent">WorksharingEvent</a> |
 | DateTime | WorksharingEvent.DateTime | DateTime |
 | Text | WorksharingEvent.Text | String |
 
 ## Class WorksharingLog
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | WorksharingLog.ByString | WorksharingLog |
+| \_\_init\_\_() | WorksharingLog.ByString | <a href="#class-worksharinglog">WorksharingLog</a> |
 | AllSessionsUseSameBuild() | WorksharingLog.AllSessionsUseSameBuild | Boolean |
 | ProcessingTime | WorksharingLog.ProcessingTime | TimeSpan |
 | SessionCount | WorksharingLog.SessionCount | Integer |
-| Sessions | WorksharingLog.Sessions | WorksharingSession[] |
+| Sessions | WorksharingLog.Sessions | <a href="#class-worksharingsession">WorksharingSession[]</a> |
 | Version | WorksharingLog.Version | String |
 
 ## Class WorksharingSession
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | WorksharingSession |
+| \_\_init\_\_() | - | <a href="#class-worksharingsession">WorksharingSession</a> |
 | CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
 | GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
-| GetSyncEvents() | WorksharingSession.SyncEvents | SyncEvent[] |
+| GetSyncEvents() | WorksharingSession.SyncEvents | <a href="#class-syncevent">SyncEvent[]</a> |
 | UsesCentralModel() | WorksharingSession.UsesCentralModel | Boolean |
 | WasTerminatedProperly() | WorksharingSession.WasTerminatedProperly | Boolean |
 | Central | WorksharingSession.Central | String |
 | Date | WorksharingSession.Date | DateTime |
 | Duration | WorksharingSession.Duration | TimeSpan |
 | End | WorksharingSession.End | DateTime |
-| Events | WorksharingSession.Events | WorksharingEvent[] |
+| Events | WorksharingSession.Events | <a href="#class-worksharingevent">WorksharingEvent[]</a> |
 | HostIP | WorksharingSession.HostIP | String |
 | HostName | WorksharingSession.HostName | String |
 | ID | WorksharingSession.ID | String |
