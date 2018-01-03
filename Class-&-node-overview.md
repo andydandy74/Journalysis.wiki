@@ -28,7 +28,7 @@
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | Journal.ByString | Journal |
+| \_\_init\_\_() | Journal.ByString | <a href="#class-journal">Journal</a> |
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
 | GetDate() | Journal.Date | DateTime |
@@ -66,22 +66,22 @@
 ## Class JournalLine
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | JournalLine |
-| AllNext() | JournalLine.AllNext | JournalLine[] |
-| AllNextOfType() | JournalLine.AllNextOfType | JournalLine[] |
-| AllNextOfTypeAndProperty() | JournalLine.AllNextOfTypeAndProperty | JournalLine[] |
-| AllPrevious() | JournalLine.AllPrevious | JournalLine[] |
-| AllPreviousOfType() | JournalLine.AllPreviousOfType | JournalLine[] |
-| AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | JournalLine[] |
+| \_\_init\_\_() | - | <a href="#class-journalline">JournalLine</a> |
+| AllNext() | JournalLine.AllNext | <a href="#class-journalline">JournalLine[]</a> |
+| AllNextOfType() | JournalLine.AllNextOfType | <a href="#class-journalline">JournalLine[]</a> |
+| AllNextOfTypeAndProperty() | JournalLine.AllNextOfTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
+| AllPrevious() | JournalLine.AllPrevious | <a href="#class-journalline">JournalLine[]</a> |
+| AllPreviousOfType() | JournalLine.AllPreviousOfType | <a href="#class-journalline">JournalLine[]</a> |
+| AllPreviousOfTypeAndProperty() | JournalLine.AllPreviousOfTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
 | GetDateTimeOfBlock() | JournalLine.GetDateTimeOfBlock | DateTime |
-| Next() | JournalLine.Next | JournalLine |
-| NextOfType() | JournalLine.NextOfType | JournalLine |
-| NextOfTypeAndProperty() | JournalLine.NextOfTypeAndProperty | JournalLine |
-| Previous() | JournalLine.Previous | JournalLine |
-| PreviousOfType() | JournalLine.PreviousOfType | JournalLine |
-| PreviousOfTypeAndProperty() | JournalLine.PreviousOfTypeAndProperty | JournalLine |
+| Next() | JournalLine.Next | <a href="#class-journalline">JournalLine</a> |
+| NextOfType() | JournalLine.NextOfType | <a href="#class-journalline">JournalLine</a> |
+| NextOfTypeAndProperty() | JournalLine.NextOfTypeAndProperty | <a href="#class-journalline">JournalLine</a> |
+| Previous() | JournalLine.Previous | <a href="#class-journalline">JournalLine</a> |
+| PreviousOfType() | JournalLine.PreviousOfType | <a href="#class-journalline">JournalLine</a> |
+| PreviousOfTypeAndProperty() | JournalLine.PreviousOfTypeAndProperty | <a href="#class-journalline">JournalLine</a> |
 | Block | JournalLine.Block | Integer |
-| Journal | - | Journal |
+| Journal | - | <a href="#class-journal">Journal</a> |
 | Number | JournalLine.Number | Integer |
 | RawText | Journal.RawText | String |
 | Type | Journal.Type | String |
@@ -204,7 +204,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Class KeyboardShortcutCommand
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | KeyboardShortCommand |
+| \_\_init\_\_() | - | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
 | HasPaths | KeyboardShortCommand.HasPaths | Boolean |
 | HasShortcuts | KeyboardShortCommand.HasShortcuts | Boolean |
 | ID | KeyboardShortCommand.ID | String |
@@ -215,18 +215,18 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Class KeyboardShortcuts
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | KeyboardShortcuts.ByString | KeyboardShortcuts |
-| CommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | KeyboardShortcutCommand[] |
+| \_\_init\_\_() | KeyboardShortcuts.ByString | <a href="#class-keyboardshortcuts">KeyboardShortcuts</a> |
+| CommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
 | CommandCount| KeyboardShortcuts.CommandCount | Integer |
 | CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
-| Commands | KeyboardShortcuts.Commands | KeyboardShortcutCommand[] |
+| Commands | KeyboardShortcuts.Commands | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
 
 ## Class LoadedAssembly
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | LoadedAssembly |
+| \_\_init\_\_() | - | <a href="#class-loadedassembly">LoadedAssembly</a> |
 | Class | LoadedAssembly.Class | String |
-| Events | LoadedAssembly.Events | JournalLine[] |
+| Events | LoadedAssembly.Events | <a href="#class-journalline">JournalLine[]</a> |
 | FileName | LoadedAssembly.FileName | String |
 | GUID | LoadedAssembly.GUID | String |
 | Name | LoadedAssembly.Name | String |
@@ -236,21 +236,21 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 ## Class LoadedModel
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | LoadedModel |
+| \_\_init\_\_() | - | <a href="#class-loadedmodel">LoadedModel</a> |
 | GetVersion() | LoadedModel.Version | String |
 | GetVersionHistory() | LoadedModel.VersionHistory | String[] |
 | NormalizePath() | - | String |
-| Events | LoadedModel.Events | LoadedModelEvent[] |
+| Events | LoadedModel.Events | <a href="#class-loadedmodelevent">LoadedModelEvent[]</a> |
 | FileName | LoadedModel.FileName | String |
-| Journal | - | Journal |
+| Journal | - | <a href="#class-journal">Journal</a> |
 | Path | LoadedModel.Path | String |
 
 ## Class LoadedModelEvent
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | LoadedModelEvent |
+| \_\_init\_\_() | - | <a href="#class-loadedmodelevent">LoadedModelEvent</a> |
 | DateTime | LoadedModelEvent.DateTime | DateTime |
-| JournalLine | LoadedModelEvent.JournalLine | JournalLine |
+| JournalLine | LoadedModelEvent.JournalLine | <a href="#class-journalline">JournalLine</a> |
 | Type | LoadedModelEvent.Type | String |
 
 ## Class SyncEvent
