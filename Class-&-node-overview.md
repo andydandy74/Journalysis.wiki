@@ -19,6 +19,10 @@
 - <a href="#class-loadedassembly">Class LoadedAssembly</a>
 - <a href="#class-loadedmodel">Class LoadedModel</a>
 - <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
+- <a href="#class-syncevent">Class SyncEvent</a>
+- <a href="#class-worksharingevent">Class WorksharingEvent</a>
+- <a href="#class-worksharinglog">Class WorksharingLog</a>
+- <a href="#class-worksharingsession">Class WorksharingSession</a>
 - <a href="#helpers">Helpers</a>
 
 ## Class Journal
@@ -248,6 +252,57 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | DateTime | LoadedModelEvent.DateTime | DateTime |
 | JournalLine | LoadedModelEvent.JournalLine | JournalLine |
 | Type | LoadedModelEvent.Type | String |
+
+## Class SyncEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | SyncEvent |
+| Duration | SyncEvent.Duration | TimeSpan |
+| End | SyncEvent.End | DateTime |
+| Start | SyncEvent.Start | DateTime |
+
+## Class WorksharingEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | WorksharingEvent |
+| DateTime | WorksharingEvent.DateTime | DateTime |
+| Text | WorksharingEvent.Text | String |
+
+## Class WorksharingLog
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | WorksharingLog.ByString | WorksharingLog |
+| AllSessionsUseSameBuild() | WorksharingLog.AllSessionsUseSameBuild | Boolean |
+| ProcessingTime | WorksharingLog.ProcessingTime | TimeSpan |
+| SessionCount | WorksharingLog.SessionCount | Integer |
+| Sessions | WorksharingLog.Sessions | WorksharingSession[] |
+| Version | WorksharingLog.Version | String |
+
+## Class WorksharingSession
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | WorksharingSession |
+| CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
+| GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
+| GetSyncEvents() | WorksharingSession.SyncEvents | SyncEvent[] |
+| UsesCentralModel() | WorksharingSession.UsesCentralModel | Boolean |
+| WasTerminatedProperly() | WorksharingSession.WasTerminatedProperly | Boolean |
+| Central | WorksharingSession.Central | String |
+| Date | WorksharingSession.Date | DateTime |
+| Duration | WorksharingSession.Duration | TimeSpan |
+| End | WorksharingSession.End | DateTime |
+| Events | WorksharingSession.Events | WorksharingEvent[] |
+| HostIP | WorksharingSession.HostIP | String |
+| HostName | WorksharingSession.HostName | String |
+| ID | WorksharingSession.ID | String |
+| Journal | WorksharingSession.Journal | String |
+| RevitBuild | WorksharingSession.Build | String |
+| RevitVersion | WorksharingSession.Version | String |
+| ServerIP | WorksharingSession.ServerIP | String |
+| ServerName | WorksharingSession.ServerName | String |
+| Start | WorksharingSession.Start | DateTime |
+| TimeBias | WorksharingSession.TimeBias | Integer |
+| User | WorksharingSession.User | String |
 
 ## Helpers
 | Dynamo Node | Data Type |
