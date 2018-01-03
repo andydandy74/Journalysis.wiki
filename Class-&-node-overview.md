@@ -34,11 +34,11 @@
 | GetDate() | Journal.Date | DateTime |
 | GetDateTimeByBlock() | Journal.GetDateTimeByBlock | DateTime |
 | GetDateTimeByBlocks() | Journal.GetDateTimeByBlock | DateTime[] |
-| GetLinesByBlock() | Journal.GetLinesByBlock | JournalLine[] |
-| GetLinesByBlocks() | Journal.GetLinesByBlock | JournalLine[] |
-| GetLinesByType() | Journal.GetLinesByType | JournalLine[] |
-| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | JournalLine[] |
-| GetLinesByTypes() | Journal.GetLinesByType | JournalLine[] |
+| GetLinesByBlock() | Journal.GetLinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByBlocks() | Journal.GetLinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByType() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByTypes() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
@@ -53,15 +53,15 @@
 | Branch | Journal.RevitBranch | String |
 | Build | Journal.RevitBuild | String |
 | LineCount | Journal.LineCount | Integer |
-| Lines | Journal.Lines | JournalLine[] |
+| Lines | Journal.Lines | <a href="#class-journalline">JournalLine[]</a> |
 | Machine | Journal.Machine | String |
 | OSVersion | Journal.OSVersion | String |
 | Path | Journal.Path | String |
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
 | User | Journal.User | String |
 | Version | Journal.RevitVersion | Integer |
-| - | Journal.LoadedAssemblies | LoadedAssembly[] |
-| - | Journal.LoadedModels | LoadedModel[] |
+| - | Journal.LoadedAssemblies | <a href="#class-loadedassembly">LoadedAssembly[]</a> |
+| - | Journal.LoadedModels | <a href="#class-loadedmodel">LoadedModel[]</a> |
 
 ## Class JournalLine
 | Python Method / Property | Dynamo Node | Data Type |
