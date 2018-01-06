@@ -12,6 +12,7 @@
 - <a href="#journalmouseevent">JournalMouseEvent</a>
 - <a href="#journaltimestamp">JournalTimeStamp</a>
 - <a href="#journaluievent">JournalUIEvent</a>
+- <a href="#journalworksharingevent">JournalWorksharingEvent</a>
 
 ## JournalAddinEvent
 [```JournalAddinEvents```](Class-&-Node-Overview#subclass-journaladdinevent) contain information that is [stored by addins](http://www.revitapidocs.com/2017/bb189da3-216c-3c59-dff4-cdd63c27d4f1.htm) in a Revit journal, e.g. for future journal playback.
