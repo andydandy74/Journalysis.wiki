@@ -14,6 +14,7 @@
    - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
    - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
    - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
+   - <a href="#subclass-journalworksharingevent">Subclass JournalWorksharingEvent</a>
 - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
 - <a href="#class-loadedassembly">Class LoadedAssembly</a>
@@ -200,6 +201,15 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | Data | JournalUIEvent.Data | String[] |
 | UIEventType | JournalUIEvent.Type | String |
+
+### Subclass JournalWorksharingEvent
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
+
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| DateTime | JournalWorksharingEvent.DateTime | DateTime |
+| SessionID | JournalWorksharingEvent.SessionID | String |
+| Text | JournalWorksharingEvent.Text | String |
 
 ## Class KeyboardShortcutCommand
 | Python Method / Property | Dynamo Node | Data Type |
