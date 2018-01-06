@@ -339,8 +339,10 @@ A typical line looks like this:
 (This sample line gets recorded when a new worksharing session starts.)
 
 The ```JournalWorksharingEvent.SessionID``` node extracts the event's session ID, in this example that would be ```$931175d6```.
+
 The ```JournalWorksharingEvent.DateTime``` node extracts the event's timestam, in this example that would be ```2017-11-07 08:38:14.274```.
-The ```JournalWorksharingEvent.Text``` node extracts the event's text message, in this example that would be ```>Session  $931175d6``` (meaning "starting new session with the ID '$931175d6'").
+
+The ```JournalWorksharingEvent.Text``` node extracts the event's text message, in this example that would be ```>Session  $931175d6``` (meaning "starting new session with the ID '$931175d6'"). 
 
 ### Use cases
 * Cross-reference between journal files and worksharing logs by means of session ID
