@@ -117,6 +117,7 @@ The ```JournalCommand.ID``` node extracts the third part of the line, in this ex
 * [```JournalGUIResourceUsage```](#journalguiresourceusage)
 * [```JournalMemoryMetrics```](#journalmemorymetrics)
 * [```JournalTimeStamps```](#journaltimestamp)
+* [```JournalWorksharingEvents```](#journalworksharingevent)
 
 There is still a lot more data to mine from comments so feel free to create an [issue[(https://github.com/andydandy74/Journalysis/issues) on this repo with your suggestions.
 
