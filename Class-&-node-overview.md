@@ -12,6 +12,7 @@
    - <a href="#subclass-journalmemorymetrics">Subclass JournalMemoryMetrics</a>
    - <a href="#subclass-journalmisccommand">Subclass JournalMiscCommand</a>
    - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
+   - <a href="#subclass-journalsysteminformation">Subclass JournalSystemInformation</a>
    - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
    - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
    - <a href="#subclass-journalworksharingevent">Subclass JournalWorksharingEvent</a>
@@ -184,6 +185,16 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | Data | JournalMouseEvent.Data | Integer[] |
 | MouseEventType | JournalMouseEvent.Type | String |
+
+### Subclass JournalSystemInformation
+_(Inherits from <a href="#class-journalline">JournalLine</a>)_
+
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| ItemNumber | JournalSystemInformation.Item | Integer |
+| Key | JournalSystemInformation.Key | String |
+| SystemInformationType | JournalSystemInformation.Type | String |
+| Value | JournalSystemInformation.Value | String |
 
 ### Subclass JournalTimeStamp
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
