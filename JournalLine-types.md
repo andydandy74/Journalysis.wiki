@@ -238,7 +238,6 @@ All nodes return integers so you can use the node output for calculations.
 If you see any ```JournalMiscCommands``` that are not part of the following list, please create an [issue](https://github.com/andydandy74/Journalysis/issues) on this repo:
 * ```Dim Jrn```
 * ```Set Jrn = CrsJournalScript```
-* ```Jrn.Size        0 ,   2495 ,   1211```
 
 ## JournalMouseEvent
 [```JournalMouseEvents```](Class-&-Node-Overview#subclass-journalmouseevent) record mouse actions in a Revit session and are used in journal playback.
