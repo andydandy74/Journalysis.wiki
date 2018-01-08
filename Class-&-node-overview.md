@@ -40,6 +40,7 @@
 | GetLinesByType() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByTypes() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
+| GetLoadedAssemblies() | Journal.LoadedAssemblies | <a href="#class-loadedassembly">LoadedAssembly[]</a> |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMinRAMAvailable() | Journal.MinRAMAvailable | Integer |
@@ -61,7 +62,6 @@
 | ProcessingTime | Journal.ProcessingTime | TimeSpan |
 | User | Journal.User | String |
 | Version | Journal.RevitVersion | Integer |
-| - | Journal.LoadedAssemblies | <a href="#class-loadedassembly">LoadedAssembly[]</a> |
 | - | Journal.LoadedModels | <a href="#class-loadedmodel">LoadedModel[]</a> |
 
 ## Class JournalLine
