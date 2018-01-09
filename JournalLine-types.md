@@ -10,6 +10,7 @@
 - <a href="#journalmemorymetrics">JournalMemoryMetrics</a>
 - <a href="#journalmisccommand">JournalMiscCommand</a>
 - <a href="#journalmouseevent">JournalMouseEvent</a>
+- <a href="#journalsysteminformation">JournalSystemInformation</a>
 - <a href="#journaltimestamp">JournalTimeStamp</a>
 - <a href="#journaluievent">JournalUIEvent</a>
 - <a href="#journalworksharingevent">JournalWorksharingEvent</a>
