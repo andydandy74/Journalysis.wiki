@@ -268,6 +268,25 @@ The ```JournalMouseEvent.Type``` node extracts the data from the rest of the lin
 [1] 552
 [2] 708
 ```
+## JournalSystemInformation
+[```JournalSystemInformation```](Class-&-Node-Overview#subclass-journalsysteminformation) are comments that record information about the hardware of the machine the journal was run on. ```JournalSystemInformation``` blocks start with an introductory ```JournalComment``` that describes the type of recorded information, e.g.:
+```
+' 0:< OPERATING SYSTEM INFORMATION:
+```
+These types can be retrieved using the ```JournalSystemInformation.Type``` node. These are the types I've seen so far:
+* OperatingSystem
+* Printer
+* PrinterConfiguration
+* Processor
+* VideoController
+
+A typical line looks like this:
+```
+' 0:<    MaxClockSpeed : 2801
+```
+Certain types (Printer, PrinterConfiguration & VideoController) may contain information about multiple devices. Devices are numbered consecutively (starting with the processor) - the device number is exposed via the ```JournalSystemInformation.Item``` node.
+
+The key-value pairs are exposed via the ```JournalSystemInformation.Key``` (in this example: ```MaxClockSpeed```) and ```JournalSystemInformation.Value``` (in this example: ```2801```) nodes respectively.
 
 ## JournalTimeStamp
 [```JournalTimeStamps```](Class-&-Node-Overview#subclass-journaltimestamp) are comments that mark the current time. I am using them to divide the journal into smaller parts which I call blocks. Every JournalTimeStamp marks the beginning of a new block.
