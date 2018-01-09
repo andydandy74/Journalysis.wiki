@@ -288,6 +288,9 @@ Certain types (Printer, PrinterConfiguration & VideoController) may contain info
 
 The key-value pairs are exposed via the ```JournalSystemInformation.Key``` (in this example: ```MaxClockSpeed```) and ```JournalSystemInformation.Value``` (in this example: ```2801```) nodes respectively.
 
+### Use cases
+* Compare system information of different machines (e.g. Windows build, CPU speed etc.) 
+
 ## JournalTimeStamp
 [```JournalTimeStamps```](Class-&-Node-Overview#subclass-journaltimestamp) are comments that mark the current time. I am using them to divide the journal into smaller parts which I call blocks. Every JournalTimeStamp marks the beginning of a new block.
 
