@@ -322,7 +322,6 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | ServerIP | WorksharingSession.ServerIP | String |
 | ServerName | WorksharingSession.ServerName | String |
 | Start | WorksharingSession.Start | DateTime |
-| TimeBias | WorksharingSession.TimeBias | Integer |
 | User | WorksharingSession.User | String |
 
 ## Helpers
