@@ -294,6 +294,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | --- | --- | --- |
 | \_\_init\_\_() | WorksharingLog.ByString | <a href="#class-worksharinglog">WorksharingLog</a> |
 | AllSessionsUseSameBuild() | WorksharingLog.AllSessionsUseSameBuild | Boolean |
+| GetSessionByID() | - | <a href="#class-worksharingsession">WorksharingSession</a> |
 | ProcessingTime | WorksharingLog.ProcessingTime | TimeSpan |
 | SessionCount | WorksharingLog.SessionCount | Integer |
 | Sessions | WorksharingLog.Sessions | <a href="#class-worksharingsession">WorksharingSession[]</a> |
