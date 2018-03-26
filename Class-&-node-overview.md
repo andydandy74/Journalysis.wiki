@@ -304,6 +304,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | <a href="#class-worksharingsession">WorksharingSession</a> |
+| CreatesDetached() | WorksharingSession.CreatesDetached | Boolean |
 | CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
 | GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
 | GetSyncEvents() | WorksharingSession.SyncEvents | <a href="#class-syncevent">SyncEvent[]</a> |
