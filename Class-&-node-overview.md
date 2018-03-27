@@ -26,6 +26,7 @@
 - <a href="#class-worksharinglog">Class WorksharingLog</a>
 - <a href="#class-worksharingsession">Class WorksharingSession</a>
 - <a href="#helpers">Helpers</a>
+- <a href="#paths">Paths</a>
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
