@@ -336,3 +336,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Helpers.AllJournalTimeStampTypes | String[] |
 | Helpers.AllJournalUIEventTypes | String[] |
 | Helpers.AllLoadedModelEventTypes | String[] |
+
+## Paths
+| Dynamo Node | Data Type |
+| --- | --- |
+| Paths.AllJournalDirectories | String[] |
+| Paths.AllKeyboardShortcutFiles | String[] |
+| Paths.JournalDirectoryByVersion | String |
+| Paths.KeyboardShortcutsFileByVersion | String |
