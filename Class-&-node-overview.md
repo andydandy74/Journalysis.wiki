@@ -309,6 +309,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
 | GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
 | GetSyncEvents() | WorksharingSession.SyncEvents | <a href="#class-syncevent">SyncEvent[]</a> |
+| HasLoadedWithLinks() | WorksharingSession.HasLoadedWithLinks | Boolean |
 | UsesCentralModel() | WorksharingSession.UsesCentralModel | Boolean |
 | WasTerminatedProperly() | WorksharingSession.WasTerminatedProperly | Boolean |
 | Central | WorksharingSession.Central | String |
