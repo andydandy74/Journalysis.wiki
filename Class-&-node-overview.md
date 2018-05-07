@@ -31,7 +31,7 @@
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | Journal.ByString | <a href="#class-journal">Journal</a> |
+| \_\_init\_\_() | Journal.ByPath | <a href="#class-journal">Journal</a> |
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
 | GetDate() | Journal.Date | DateTime |
