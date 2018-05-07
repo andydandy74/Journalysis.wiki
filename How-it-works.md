@@ -12,7 +12,7 @@ The package enables you to process three types of Revit-related files:
 * All nodes are designed to operate on singletons as well as 1D lists. For anything else use Dynamo's ```List@Level``` functionality.
 
 ## Journals
-* Constructor: ```Journal.ByString``` node
+* Constructor: ```Journal.ByPath``` node
 ### Relevant classes:
 * [Journal](Class-&-node-overview#class-journal)
   * [JournalLine](Class-&-node-overview#class-journalline) (and its subclasses)
@@ -29,13 +29,13 @@ The package enables you to process three types of Revit-related files:
 * See [JournalLine types](JournalLine-types) for more details.
 
 ## KeyboardShortcuts files
-* Constructor: ```KeyboardShortcuts.ByString``` node
+* Constructor: ```KeyboardShortcuts.ByPath``` node
 ### Relevant classes:
 * [KeyboardShortcuts](Class-&-node-overview#class-keyboardshortcuts)
   * [KeyboardShortcutCommand](Class-&-node-overview#class-keyboardshortcutcommand)
 
 ## Worksharing logs
-* Constructor: ```WorksharingLog.ByString``` node
+* Constructor: ```WorksharingLog.ByPath``` node
 ### Relevant classes:
 * [WorksharingLog](Class-&-node-overview#class-worksharinglog)
   * [WorksharingSession](Class-&-node-overview#class-worksharingsession)
