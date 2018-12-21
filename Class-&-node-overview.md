@@ -263,7 +263,6 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | GetVersionHistory() | LoadedModel.VersionHistory | String[] |
 | NormalizePath() | - | String |
 | Events | LoadedModel.Events | <a href="#class-loadedmodelevent">LoadedModelEvent[]</a> |
-| FileName | LoadedModel.FileName | String |
 | Journal | - | <a href="#class-journal">Journal</a> |
 | Path | LoadedModel.Path | String |
 
