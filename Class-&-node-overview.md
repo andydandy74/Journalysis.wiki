@@ -317,13 +317,13 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Duration | WorksharingSession.Duration | TimeSpan |
 | End | WorksharingSession.End | DateTime |
 | Events | WorksharingSession.Events | <a href="#class-worksharingevent">WorksharingEvent[]</a> |
-| HostIP | WorksharingSession.HostIP | String |
+| HostAddress | WorksharingSession.HostAddress | String |
 | HostName | WorksharingSession.HostName | String |
 | ID | WorksharingSession.ID | String |
 | Journal | WorksharingSession.Journal | String |
 | RevitBuild | WorksharingSession.Build | String |
 | RevitVersion | WorksharingSession.Version | String |
-| ServerIP | WorksharingSession.ServerIP | String |
+| ServerAddress | WorksharingSession.ServerAddress | String |
 | ServerName | WorksharingSession.ServerName | String |
 | Start | WorksharingSession.Start | DateTime |
 | User | WorksharingSession.User | String |
