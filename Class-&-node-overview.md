@@ -35,14 +35,14 @@
 | ContainsAPIErrors() | Journal.ContainsAPIErrors | Boolean |
 | ContainsExceptions() | Journal.ContainsExceptions | Boolean |
 | GetDate() | Journal.Date | DateTime |
-| GetDateTimeByBlock() | Journal.GetDateTimeByBlock | DateTime |
-| GetDateTimeByBlocks() | Journal.GetDateTimeByBlock | DateTime[] |
-| GetLinesByBlock() | Journal.GetLinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
-| GetLinesByBlocks() | Journal.GetLinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
-| GetLinesByDateTime() | Journal.GetLinesByDateTime | <a href="#class-journalline">JournalLine[]</a> |
-| GetLinesByType() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
-| GetLinesByTypeAndProperty() | Journal.GetLinesByTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
-| GetLinesByTypes() | Journal.GetLinesByType | <a href="#class-journalline">JournalLine[]</a> |
+| GetDateTimeByBlock() | Journal.DateTimeByBlock | DateTime |
+| GetDateTimeByBlocks() | Journal.DateTimeByBlock | DateTime[] |
+| GetLinesByBlock() | Journal.LinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByBlocks() | Journal.LinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByDateTime() | Journal.LinesByDateTime | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByType() | Journal.LinesByType | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByTypeAndProperty() | Journal.LinesByTypeAndProperty | <a href="#class-journalline">JournalLine[]</a> |
+| GetLinesByTypes() | Journal.LinesByType | <a href="#class-journalline">JournalLine[]</a> |
 | GetLoadedAssemblies() | Journal.LoadedAssemblies | <a href="#class-loadedassembly">LoadedAssembly[]</a> |
 | GetMaxRAMPeak() | Journal.MaxRAMPeak | Integer |
 | GetMaxVMPeak() | Journal.MaxRAMPeak | Integer |
