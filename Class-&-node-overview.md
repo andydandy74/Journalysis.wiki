@@ -37,6 +37,8 @@
 | GetDate() | Journal.Date | DateTime |
 | GetDateTimeByBlock() | Journal.DateTimeByBlock | DateTime |
 | GetDateTimeByBlocks() | Journal.DateTimeByBlock | DateTime[] |
+| GetFirstLines() | Journal.FirstLines | <a href="#class-journalline">JournalLine[]</a> |
+| GetLastLines() | Journal.LastLines | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByBlock() | Journal.LinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByBlocks() | Journal.LinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByDateTime() | Journal.LinesByDateTime | <a href="#class-journalline">JournalLine[]</a> |
