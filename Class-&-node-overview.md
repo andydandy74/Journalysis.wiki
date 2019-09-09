@@ -19,6 +19,7 @@
 - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
 - <a href="#class-loadedassembly">Class LoadedAssembly</a>
+- <a href="#class-loadedlink">Class LoadedLink</a>
 - <a href="#class-loadedmodel">Class LoadedModel</a>
 - <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
 - <a href="#class-syncevent">Class SyncEvent</a>
