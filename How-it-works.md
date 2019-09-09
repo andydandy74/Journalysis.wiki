@@ -41,3 +41,4 @@ The package enables you to process three types of Revit-related files:
   * [WorksharingSession](Class-&-node-overview#class-worksharingsession)
     * [WorksharingEvent](Class-&-node-overview#class-worksharingevent)
     * [SyncEvent](Class-&-node-overview#class-syncevent)
+    * [LoadedLink](Class-&-node-overview#class-loadedlink)
