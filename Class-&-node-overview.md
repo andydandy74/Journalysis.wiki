@@ -258,6 +258,16 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Path | LoadedAssembly.Path | String |
 | Vendor | LoadedAssembly.Vendor | String |
 
+## Class LoadedLink
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-loadedlink">LoadedLink</a> |
+| FileName | LoadedLink.FileName | String |
+| FullPath | LoadedLink.FullPath | String |
+| LoadDuration | LoadedLink.LoadDuration | TimeSpan |
+| LoadEnd | LoadedLink.LoadEnd | DateTime |
+| LoadStart | LoadedLink.LoadStart | DateTime |
+
 ## Class LoadedModel
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -310,6 +320,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | CreatesDetached() | WorksharingSession.CreatesDetached | Boolean |
 | CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
 | GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
+| GetLoadedLinks() | WorksharingSession.LoadedLinks | <a href="#class-loadedlink">LoadedLink[]</a> |
 | GetSyncEvents() | WorksharingSession.SyncEvents | <a href="#class-syncevent">SyncEvent[]</a> |
 | HasLoadedWithLinks() | WorksharingSession.HasLoadedWithLinks | Boolean |
 | UsesCentralModel() | WorksharingSession.UsesCentralModel | Boolean |
