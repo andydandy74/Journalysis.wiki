@@ -1,33 +1,34 @@
 - <a href="#class-journal">Class Journal</a>
-- <a href="#class-journalline">Class JournalLine</a>
-   - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
-   - <a href="#subclass-journalapimessage">Subclass JournalAPIMessage</a>
-   - <a href="#subclass-journalbasicfileinfo">Subclass JournalBasicFileInfo</a>
-   - <a href="#subclass-journalcommand">Subclass JournalCommand</a>
-   - <a href="#subclass-journalcomment">Subclass JournalComment</a>
-   - <a href="#subclass-journaldata">Subclass JournalData</a>
-   - <a href="#subclass-journaldirective">Subclass JournalDirective</a>
-   - <a href="#subclass-journalguiresourceusage">Subclass JournalGUIResourceUsage</a>
-   - <a href="#subclass-journalkeyboardevent">Subclass JournalKeyboardEvent</a>
-   - <a href="#subclass-journalmemorymetrics">Subclass JournalMemoryMetrics</a>
-   - <a href="#subclass-journalmisccommand">Subclass JournalMiscCommand</a>
-   - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
-   - <a href="#subclass-journalsysteminformation">Subclass JournalSystemInformation</a>
-   - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
-   - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
-   - <a href="#subclass-journalworksharingevent">Subclass JournalWorksharingEvent</a>
-- <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
+   - <a href="#helpers">Helpers</a>
+   - <a href="#class-journalline">Class JournalLine</a>
+      - <a href="#subclass-journaladdinevent">Subclass JournalAddinEvent</a>
+      - <a href="#subclass-journalapimessage">Subclass JournalAPIMessage</a>
+      - <a href="#subclass-journalbasicfileinfo">Subclass JournalBasicFileInfo</a>
+      - <a href="#subclass-journalcommand">Subclass JournalCommand</a>
+      - <a href="#subclass-journalcomment">Subclass JournalComment</a>
+      - <a href="#subclass-journaldata">Subclass JournalData</a>
+      - <a href="#subclass-journaldirective">Subclass JournalDirective</a>
+      - <a href="#subclass-journalguiresourceusage">Subclass JournalGUIResourceUsage</a>
+      - <a href="#subclass-journalkeyboardevent">Subclass JournalKeyboardEvent</a>
+      - <a href="#subclass-journalmemorymetrics">Subclass JournalMemoryMetrics</a>
+      - <a href="#subclass-journalmisccommand">Subclass JournalMiscCommand</a>
+      - <a href="#subclass-journalmouseevent">Subclass JournalMouseEvent</a>
+      - <a href="#subclass-journalsysteminformation">Subclass JournalSystemInformation</a>
+      - <a href="#subclass-journaltimestamp">Subclass JournalTimeStamp</a>
+      - <a href="#subclass-journaluievent">Subclass JournalUIEvent</a>
+      - <a href="#subclass-journalworksharingevent">Subclass JournalWorksharingEvent</a>
+   - <a href="#class-loadedassembly">Class LoadedAssembly</a>
+   - <a href="#class-loadedmodel">Class LoadedModel</a>
+      - <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
+   - <a href="#paths">Paths</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
-- <a href="#class-loadedassembly">Class LoadedAssembly</a>
-- <a href="#class-loadedlink">Class LoadedLink</a>
-- <a href="#class-loadedmodel">Class LoadedModel</a>
-- <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
-- <a href="#class-syncevent">Class SyncEvent</a>
-- <a href="#class-worksharingevent">Class WorksharingEvent</a>
+   - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
+   - <a href="#paths">Paths</a>
 - <a href="#class-worksharinglog">Class WorksharingLog</a>
-- <a href="#class-worksharingsession">Class WorksharingSession</a>
-- <a href="#helpers">Helpers</a>
-- <a href="#paths">Paths</a>
+   - <a href="#class-worksharingsession">Class WorksharingSession</a>
+      - <a href="#class-loadedlink">Class LoadedLink</a>
+      - <a href="#class-syncevent">Class SyncEvent</a>
+      - <a href="#class-worksharingevent">Class WorksharingEvent</a>
 
 ## Class Journal
 | Python Method / Property | Dynamo Node | Data Type |
@@ -70,7 +71,7 @@
 | Version | Journal.RevitVersion | Integer |
 | - | Journal.LoadedModels | <a href="#class-loadedmodel">LoadedModel[]</a> |
 
-## Class JournalLine
+### Class JournalLine
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | <a href="#class-journalline">JournalLine</a> |
@@ -93,14 +94,14 @@
 | RawText | Journal.RawText | String |
 | Type | Journal.Type | String |
 
-### Subclass JournalAddinEvent
+#### Subclass JournalAddinEvent
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | MessageText | JournalAddinEvent.Text | String |
 
-### Subclass JournalAPIMessage
+#### Subclass JournalAPIMessage
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property |  Dynamo Node | Data Type |
@@ -109,7 +110,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | MessageText | JournalAPIMessage.Text | String |
 | MessageType | JournalAPIMessage.Type | String |
 
-### Subclass JournalBasicFileInfo
+#### Subclass JournalBasicFileInfo
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property |  Dynamo Node | Data Type |
@@ -120,7 +121,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Locale | JournalBasicFileInfo.Locale | String |
 | Worksharing | JournalBasicFileInfo.Worksharing | String |
 
-### Subclass JournalCommand
+#### Subclass JournalCommand
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -129,12 +130,12 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | CommandID | JournalCommand.ID | String |
 | CommandType | JournalCommand.Type | String |
 
-### Subclass JournalComment
+#### Subclass JournalComment
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 No specific methods or properties
 
-### Subclass JournalData
+#### Subclass JournalData
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -142,7 +143,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Key | JournalData.Key | String |
 | Values | JournalData.Values | String[] |
 
-### Subclass JournalDirective
+#### Subclass JournalDirective
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -150,7 +151,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Key | JournalDirective.Key | String |
 | Values | JournalDirective.Values | String[] |
 
-### Subclass JournalGUIResourceUsage
+#### Subclass JournalGUIResourceUsage
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -159,14 +160,14 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Used | JournalGUIResourceUsage.Used | Integer |
 | User | JournalGUIResourceUsage.Used | Integer |
 
-### Subclass JournalKeyboardEvent
+#### Subclass JournalKeyboardEvent
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | Key | JournalKeyboardEvent.Key | String |
 
-### Subclass JournalMemoryMetrics
+#### Subclass JournalMemoryMetrics
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -178,12 +179,12 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | VMPeak | JournalMemoryMetrics.VMPeak | Integer |
 | VMUsed | JournalMemoryMetrics.VMUsed | Integer |
 
-### Subclass JournalMiscCommand
+#### Subclass JournalMiscCommand
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 No specific methods or properties
 
-### Subclass JournalMouseEvent
+#### Subclass JournalMouseEvent
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -191,7 +192,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Data | JournalMouseEvent.Data | Integer[] |
 | MouseEventType | JournalMouseEvent.Type | String |
 
-### Subclass JournalSystemInformation
+#### Subclass JournalSystemInformation
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -201,7 +202,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | SystemInformationType | JournalSystemInformation.Type | String |
 | Value | JournalSystemInformation.Value | String |
 
-### Subclass JournalTimeStamp
+#### Subclass JournalTimeStamp
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -210,7 +211,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Description | JournalTimeStamp.Description | String |
 | TimeStampType | JournalTimeStamp.Type | String |
 
-### Subclass JournalUIEvent
+#### Subclass JournalUIEvent
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -218,7 +219,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Data | JournalUIEvent.Data | String[] |
 | UIEventType | JournalUIEvent.Type | String |
 
-### Subclass JournalWorksharingEvent
+#### Subclass JournalWorksharingEvent
 _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 
 | Python Method / Property | Dynamo Node | Data Type |
@@ -227,27 +228,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | SessionID | JournalWorksharingEvent.SessionID | String |
 | Text | JournalWorksharingEvent.Text | String |
 
-## Class KeyboardShortcutCommand
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
-| HasPaths | KeyboardShortCommand.HasPaths | Boolean |
-| HasShortcuts | KeyboardShortCommand.HasShortcuts | Boolean |
-| ID | KeyboardShortCommand.ID | String |
-| Name | KeyboardShortCommand.Name | String |
-| Paths | KeyboardShortCommand.Paths | String[] |
-| Shortcuts | KeyboardShortCommand.Shortcuts | String[] |
-
-## Class KeyboardShortcuts
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | KeyboardShortcuts.ByPath | <a href="#class-keyboardshortcuts">KeyboardShortcuts</a> |
-| CommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
-| CommandCount| KeyboardShortcuts.CommandCount | Integer |
-| CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
-| Commands | KeyboardShortcuts.Commands | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
-
-## Class LoadedAssembly
+### Class LoadedAssembly
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | <a href="#class-loadedassembly">LoadedAssembly</a> |
@@ -258,6 +239,29 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Name | LoadedAssembly.Name | String |
 | Path | LoadedAssembly.Path | String |
 | Vendor | LoadedAssembly.Vendor | String |
+
+## Class KeyboardShortcuts
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | KeyboardShortcuts.ByPath | <a href="#class-keyboardshortcuts">KeyboardShortcuts</a> |
+| GetCommandbyId() | KeyboardShortcuts.CommandByID | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
+| GetCommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
+| CommandCount| KeyboardShortcuts.CommandCount | Integer |
+| CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
+| Commands | KeyboardShortcuts.Commands | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
+
+### Class KeyboardShortcutCommand
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
+| HasPaths | KeyboardShortCommand.HasPaths | Boolean |
+| HasShortcuts | KeyboardShortCommand.HasShortcuts | Boolean |
+| ID | KeyboardShortCommand.ID | String |
+| Name | KeyboardShortCommand.Name | String |
+| Paths | KeyboardShortCommand.Paths | String[] |
+| Shortcuts | KeyboardShortCommand.Shortcuts | String[] |
+
+
 
 ## Class LoadedLink
 | Python Method / Property | Dynamo Node | Data Type |
