@@ -280,16 +280,16 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | KeyboardShortcuts.ByPath | <a href="#class-keyboardshortcuts">KeyboardShortcuts</a> |
-| GetCommandbyId() | KeyboardShortcuts.CommandByID | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
-| GetCommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
+| GetCommandbyId() | KeyboardShortcuts.CommandByID | <a href="#class-keyboardshortcutcommand">KeyboardShortcutCommand</a> |
+| GetCommandsWithShortcuts() | KeyboardShortcuts.CommandsWithShortcuts | <a href="#class-keyboardshortcutcommand">KeyboardShortcutCommand[]</a> |
 | CommandCount| KeyboardShortcuts.CommandCount | Integer |
 | CommandCountWithShortcuts| KeyboardShortcuts.CommandCountWithShortcuts | Integer |
-| Commands | KeyboardShortcuts.Commands | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand[]</a> |
+| Commands | KeyboardShortcuts.Commands | <a href="#class-keyboardshortcutcommand">KeyboardShortcutCommand[]</a> |
 
 ### Class KeyboardShortcutCommand
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-keyboardshortcutcommand">KeyboardShortCommand</a> |
+| \_\_init\_\_() | - | <a href="#class-keyboardshortcutcommand">KeyboardShortcutCommand</a> |
 | HasPaths | KeyboardShortCommand.HasPaths | Boolean |
 | HasShortcuts | KeyboardShortCommand.HasShortcuts | Boolean |
 | ID | KeyboardShortCommand.ID | String |
