@@ -71,6 +71,17 @@
 | Version | Journal.RevitVersion | Integer |
 | - | Journal.LoadedModels | <a href="#class-loadedmodel">LoadedModel[]</a> |
 
+### Helpers
+| Dynamo Node | Data Type |
+| --- | --- |
+| Helpers.AllJournalAPIMessageTypes | String[] |
+| Helpers.AllJournalCommandTypes | String[] |
+| Helpers.AllJournalLineTypes | String[] |
+| Helpers.AllJournalMouseEventTypes | String[] |
+| Helpers.AllJournalTimeStampTypes | String[] |
+| Helpers.AllJournalUIEventTypes | String[] |
+| Helpers.AllLoadedModelEventTypes | String[] |
+
 ### Class JournalLine
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -240,6 +251,31 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Path | LoadedAssembly.Path | String |
 | Vendor | LoadedAssembly.Vendor | String |
 
+### Class LoadedModel
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-loadedmodel">LoadedModel</a> |
+| GetVersion() | LoadedModel.Version | String |
+| GetVersionHistory() | LoadedModel.VersionHistory | String[] |
+| NormalizePath() | - | String |
+| Events | LoadedModel.Events | <a href="#class-loadedmodelevent">LoadedModelEvent[]</a> |
+| Journal | - | <a href="#class-journal">Journal</a> |
+| Path | LoadedModel.Path | String |
+
+#### Class LoadedModelEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-loadedmodelevent">LoadedModelEvent</a> |
+| DateTime | LoadedModelEvent.DateTime | DateTime |
+| JournalLine | LoadedModelEvent.JournalLine | <a href="#class-journalline">JournalLine</a> |
+| Type | LoadedModelEvent.Type | String |
+
+### Paths
+| Dynamo Node | Data Type |
+| --- | --- |
+| Paths.AllJournalDirectories | String[] |
+| Paths.JournalDirectoryByVersion | String |
+
 ## Class KeyboardShortcuts
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
@@ -261,51 +297,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Paths | KeyboardShortCommand.Paths | String[] |
 | Shortcuts | KeyboardShortCommand.Shortcuts | String[] |
 
-
-
-## Class LoadedLink
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-loadedlink">LoadedLink</a> |
-| FileName | LoadedLink.FileName | String |
-| FullPath | LoadedLink.FullPath | String |
-| LoadDuration | LoadedLink.LoadDuration | TimeSpan |
-| LoadEnd | LoadedLink.LoadEnd | DateTime |
-| LoadStart | LoadedLink.LoadStart | DateTime |
-
-## Class LoadedModel
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-loadedmodel">LoadedModel</a> |
-| GetVersion() | LoadedModel.Version | String |
-| GetVersionHistory() | LoadedModel.VersionHistory | String[] |
-| NormalizePath() | - | String |
-| Events | LoadedModel.Events | <a href="#class-loadedmodelevent">LoadedModelEvent[]</a> |
-| Journal | - | <a href="#class-journal">Journal</a> |
-| Path | LoadedModel.Path | String |
-
-## Class LoadedModelEvent
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-loadedmodelevent">LoadedModelEvent</a> |
-| DateTime | LoadedModelEvent.DateTime | DateTime |
-| JournalLine | LoadedModelEvent.JournalLine | <a href="#class-journalline">JournalLine</a> |
-| Type | LoadedModelEvent.Type | String |
-
-## Class SyncEvent
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-syncevent">SyncEvent</a> |
-| Duration | SyncEvent.Duration | TimeSpan |
-| End | SyncEvent.End | DateTime |
-| Start | SyncEvent.Start | DateTime |
-
-## Class WorksharingEvent
-| Python Method / Property | Dynamo Node | Data Type |
-| --- | --- | --- |
-| \_\_init\_\_() | - | <a href="#class-worksharingevent">WorksharingEvent</a> |
-| DateTime | WorksharingEvent.DateTime | DateTime |
-| Text | WorksharingEvent.Text | String |
+### Paths
+| Dynamo Node | Data Type |
+| --- | --- |
+| Paths.AllKeyboardShortcutFiles | String[] |
+| Paths.KeyboardShortcutsFileByVersion | String |
 
 ## Class WorksharingLog
 | Python Method / Property | Dynamo Node | Data Type |
@@ -318,7 +314,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Sessions | WorksharingLog.Sessions | <a href="#class-worksharingsession">WorksharingSession[]</a> |
 | Version | WorksharingLog.Version | String |
 
-## Class WorksharingSession
+### Class WorksharingSession
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | <a href="#class-worksharingsession">WorksharingSession</a> |
@@ -346,21 +342,27 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Start | WorksharingSession.Start | DateTime |
 | User | WorksharingSession.User | String |
 
-## Helpers
-| Dynamo Node | Data Type |
-| --- | --- |
-| Helpers.AllJournalAPIMessageTypes | String[] |
-| Helpers.AllJournalCommandTypes | String[] |
-| Helpers.AllJournalLineTypes | String[] |
-| Helpers.AllJournalMouseEventTypes | String[] |
-| Helpers.AllJournalTimeStampTypes | String[] |
-| Helpers.AllJournalUIEventTypes | String[] |
-| Helpers.AllLoadedModelEventTypes | String[] |
+#### Class LoadedLink
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-loadedlink">LoadedLink</a> |
+| FileName | LoadedLink.FileName | String |
+| FullPath | LoadedLink.FullPath | String |
+| LoadDuration | LoadedLink.LoadDuration | TimeSpan |
+| LoadEnd | LoadedLink.LoadEnd | DateTime |
+| LoadStart | LoadedLink.LoadStart | DateTime |
 
-## Paths
-| Dynamo Node | Data Type |
-| --- | --- |
-| Paths.AllJournalDirectories | String[] |
-| Paths.AllKeyboardShortcutFiles | String[] |
-| Paths.JournalDirectoryByVersion | String |
-| Paths.KeyboardShortcutsFileByVersion | String |
+#### Class SyncEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-syncevent">SyncEvent</a> |
+| Duration | SyncEvent.Duration | TimeSpan |
+| End | SyncEvent.End | DateTime |
+| Start | SyncEvent.Start | DateTime |
+
+#### Class WorksharingEvent
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-worksharingevent">WorksharingEvent</a> |
+| DateTime | WorksharingEvent.DateTime | DateTime |
+| Text | WorksharingEvent.Text | String |
