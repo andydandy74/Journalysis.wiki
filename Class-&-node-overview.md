@@ -358,6 +358,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | \_\_init\_\_() | - | <a href="#class-syncevent">SyncEvent</a> |
 | Duration | SyncEvent.Duration | TimeSpan |
 | End | SyncEvent.End | DateTime |
+| ReloadLatestCount | SyncEvent.ReloadLatestCount | Integer |
 | Start | SyncEvent.Start | DateTime |
 
 #### Class WorksharingEvent
