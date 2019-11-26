@@ -262,7 +262,7 @@ The ```JournalMouseEvent.Type``` node extracts the first part of the line, in th
 * Scroll
 * Wheel
 
-The ```JournalMouseEvent.Type``` node extracts the data from the rest of the line, in this example that would be:
+The ```JournalMouseEvent.Data``` node extracts the data from the rest of the line, in this example that would be:
 ```
 [0] 0
 [1] 552
