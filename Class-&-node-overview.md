@@ -318,13 +318,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | \_\_init\_\_() | - | <a href="#class-worksharingsession">WorksharingSession</a> |
-| CreatesDetached() | WorksharingSession.CreatesDetached | Boolean |
-| CreatesNewCentral() | WorksharingSession.CreatesNewCentral | Boolean |
 | GetLoadDuration() | WorksharingSession.LoadDuration | TimeSpan |
 | GetLoadedLinks() | WorksharingSession.LoadedLinks | <a href="#class-loadedlink">LoadedLink[]</a> |
+| GetSessionType() | WorksharingSession.Type | String |
 | GetSyncEvents() | WorksharingSession.SyncEvents | <a href="#class-syncevent">SyncEvent[]</a> |
 | HasLoadedWithLinks() | WorksharingSession.HasLoadedWithLinks | Boolean |
-| UsesCentralModel() | WorksharingSession.UsesCentralModel | Boolean |
 | WasTerminatedProperly() | WorksharingSession.WasTerminatedProperly | Boolean |
 | Central | WorksharingSession.Central | String |
 | Date | WorksharingSession.Date | DateTime |
