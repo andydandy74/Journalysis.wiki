@@ -10,6 +10,8 @@
 * http://revitclinic.typepad.com/my_weblog/2011/11/journal-file-parser.html
 * http://insidethefactory.typepad.com/my_weblog/2012/02/visualizing-journals.html
 * https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-read-the-journal-file-Revit.html
+* https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/simplecontent/content/how-to-read-the-revit-journal-file-understanding-journal-files-part-1-0.html
+* https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/simplecontent/content/how-to-read-the-revit-journal-file-understanding-journal-files-part-2.html
 * https://autodeskuniversity.smarteventscloud.com/connect/sessionDetail.ww?SESSION_ID=125158
 
 ## Worksharing Logs
