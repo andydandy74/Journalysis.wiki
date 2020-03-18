@@ -1,4 +1,4 @@
-This is a collection of links to articles about journal analysis that I've come across so far:
+## Journals
 * http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-1.html
 * http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-2.html
 * http://revitclinic.typepad.com/my_weblog/2009/03/a-journal-file-story-part-3.html
@@ -12,8 +12,10 @@ This is a collection of links to articles about journal analysis that I've come 
 * https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/How-to-read-the-journal-file-Revit.html
 * https://autodeskuniversity.smarteventscloud.com/connect/sessionDetail.ww?SESSION_ID=125158
 
-And here's an interesting article about worksharing logs:
+## Worksharing Logs
+* https://knowledge.autodesk.com/support/revit-products/troubleshooting/caas/simplecontent/content/how-to-read-the-revit-worksharing-log-slog-file.html
 * http://revitclinic.typepad.com/my_weblog/2010/05/worksharing-log-file-tips.html
+* https://revitclinic.typepad.com/my_weblog/2010/03/synchronize-with-central-troubleshooting.html
 
-A related paper from academia:
+## Academia
 * Yarmohammadi, Saman & Pourabolghasem, Reza & Shirazi, Arezoo & Ashuri, Baabak. (2016). [A Sequential Pattern Mining Approach to Extract Information from BIM Design Log Files](https://www.researchgate.net/publication/308174811_A_Sequential_Pattern_Mining_Approach_to_Extract_Information_from_BIM_Design_Log_Files). 33rd International Symposium on Automation and Robotics in Construction. 
