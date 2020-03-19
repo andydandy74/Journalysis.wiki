@@ -1,4 +1,6 @@
-| Acronym | Meaning | Processed by Journalysis |
+This is a dictionary of all the terms I found in worksharing logs so far. Some are obvious, others not. Thanks to the Factory for providing the meanings of the less obvious ones.
+
+| Term / Acronym | Meaning | Processed by Journalysis |
 | --- | --- | --- |
 | AAoRPoE | Attempt acquire or relinquish partitions or Elements | NO |
 | AJ | Transparent borrowing for autojoin | NO |
