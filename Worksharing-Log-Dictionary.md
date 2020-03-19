@@ -18,11 +18,3 @@
 | SuggestSTC | Revit suggesting to sync with central | NO |
 | WSConfig | ... | --- |
 | WSD | Worksharing dialogue | --- |
-
-
-
-    AAoRPoE
-    AJ
-    EED
-    EOTC
-    ROB
