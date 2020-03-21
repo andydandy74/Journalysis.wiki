@@ -28,6 +28,7 @@ This is a dictionary of all the terms I found in worksharing logs so far. Some a
 | server | ... | YES |
 | Session | Worksharing session | YES |
 | STC | Syncing with central model | YES |
+| STL | Saving to local copy | YES |
 | SuggestSTC | Revit suggesting to sync with central | NO |
 | user | Username of the Revit session | YES |
 | WSConfig | Applying the worksharing configuration after opening the model | YES |
