@@ -358,6 +358,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | End | SyncEvent.End | DateTime |
 | ReloadLatestCount | SyncEvent.ReloadLatestCount | Integer |
 | Start | SyncEvent.Start | DateTime |
+| WasAborted | SyncEvent.WasAborted | Boolean |
 
 #### Class WorksharingEvent
 | Python Method / Property | Dynamo Node | Data Type |
