@@ -25,6 +25,7 @@
    - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
    - <a href="#paths-1">Paths</a>
 - <a href="#class-worksharinglog">Class WorksharingLog</a>
+   - <a href="#helpers1">Helpers</a>
    - <a href="#class-worksharingsession">Class WorksharingSession</a>
       - <a href="#class-loadedlink">Class LoadedLink</a>
       - <a href="#class-syncevent">Class SyncEvent</a>
@@ -313,6 +314,11 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | SessionCount | WorksharingLog.SessionCount | Integer |
 | Sessions | WorksharingLog.Sessions | <a href="#class-worksharingsession">WorksharingSession[]</a> |
 | Version | WorksharingLog.Version | String |
+
+### Helpers
+| Dynamo Node | Data Type |
+| --- | --- |
+| Helpers.FindSyncEventOverlaps | SyncEvents[] |
 
 ### Class WorksharingSession
 | Python Method / Property | Dynamo Node | Data Type |
