@@ -6,6 +6,7 @@
 ## 2.3.1
 (not yet released)
 - New node: SyncEvent.WasAborted
+- New node: FindSyncEventOverlaps
 
 ## 2.3.0
 - Migrated from v1.34.0
@@ -15,6 +16,7 @@
 ## 1.34.1
 (not yet released)
 - New node: SyncEvent.WasAborted
+- New node: FindSyncEventOverlaps
 
 ## 1.34.0
 - First release
