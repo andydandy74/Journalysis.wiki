@@ -25,7 +25,7 @@
    - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
    - <a href="#paths-1">Paths</a>
 - <a href="#class-worksharinglog">Class WorksharingLog</a>
-   - <a href="#helpers1">Helpers</a>
+   - <a href="#helpers-1">Helpers</a>
    - <a href="#class-worksharingsession">Class WorksharingSession</a>
       - <a href="#class-loadedlink">Class LoadedLink</a>
       - <a href="#class-syncevent">Class SyncEvent</a>
