@@ -4,7 +4,6 @@
 # Journalysis for Dynamo 2.x
 
 ## 2.3.1
-(not yet released)
 - New node: SyncEvent.WasAborted
 - New node: FindSyncEventOverlaps
 
@@ -14,7 +13,6 @@
 # Journalysis for Dynamo 1.x
 
 ## 1.34.1
-(not yet released)
 - New node: SyncEvent.WasAborted
 - New node: FindSyncEventOverlaps
 
