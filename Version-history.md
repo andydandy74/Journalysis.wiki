@@ -6,6 +6,7 @@
 ## 2.3.2
 (not yet released)
 - Bugfix: Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
+- Bugfix: Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
 
 ## 2.3.1
 - New node: SyncEvent.WasAborted
