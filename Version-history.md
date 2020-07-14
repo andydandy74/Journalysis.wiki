@@ -17,10 +17,6 @@
 
 # Journalysis for Dynamo 1.x
 
-## 1.34.2
-(not yet released)
-- Bugfix: Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
-
 ## 1.34.1
 - New node: SyncEvent.WasAborted
 - New node: FindSyncEventOverlaps
