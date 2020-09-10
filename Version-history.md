@@ -7,10 +7,12 @@
 (not yet released)
 - Bugfix: Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
 - Bugfix: Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
+- Bugfix: WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User in Revit 2020+
 
 ## 2.3.1
 - New node: SyncEvent.WasAborted
 - New node: FindSyncEventOverlaps
+- Added Revit 2020 compatibility
 
 ## 2.3.0
 - Migrated from v1.34.0
