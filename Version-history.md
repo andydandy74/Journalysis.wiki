@@ -11,7 +11,7 @@
 - Bugfix: Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Bugfix: KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
 - Bugfix: WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User in Revit 2020+
-- Bugfix: worksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
+- Bugfix: WorksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
 
 ## 2.3.1
 - New node: SyncEvent.WasAborted
