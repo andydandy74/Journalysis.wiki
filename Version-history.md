@@ -9,7 +9,7 @@
 - Bugfix: Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
 - Bugfix: Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
 - Bugfix: Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
-- Bugfix: KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by @denizmaral)
+- Bugfix: KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
 - Bugfix: WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User in Revit 2020+
 
 ## 2.3.1
