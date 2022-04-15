@@ -14,6 +14,7 @@
 - Compatibility: Journal.User now works with Revit 2022+ journals
 - Compatibility: JournalCommand.ID now works with Revit 2022+ journals
 - Compatibility: JournalComment.Key now works with Revit 2022+ journals
+- Compatibility: JournalData.Key now works with Revit 2022+ journals
 - Bugfix: KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
 - Compatibility: WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User in Revit 2020+
 - Compatibility: WorksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
