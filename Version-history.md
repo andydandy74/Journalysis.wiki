@@ -20,7 +20,6 @@
 - Journal.StartupTime now works with Revit 2022+ journals
 - Journal.User now works with Revit 2022+ journals
 - JournalCommand.ID now works with Revit 2022+ journals
-- JournalComment.Key now works with Revit 2022+ journals
 - JournalData.Key now works with Revit 2022+ journals
 - JournalDirective.Key now works with Revit 2022+ journals
 - WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User for Revit 2020+ worksharing logs
