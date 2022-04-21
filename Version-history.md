@@ -5,23 +5,25 @@
 
 ## 2.4.0
 (not yet released)
-- Bugfix: Journal.LoadedAssemblies now working again
-- Bugfix: Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
-- Bugfix: Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
-- Bugfix: Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
-- Bugfix: Journal.ByPath now classifies JournalGUIResourceUsage lines correctly again
-- Compatibility: Journal.ByPath now classifies JournalSystemInformation lines correctly in Revit 2021+ journals
-- Compatibility: Journal.OSVersion now works with Revit 2021+ journals
-- Compatibility: Journal.RevitVersion now works with Revit 2022+ journals
-- Compatibility: Journal.StartupTime now works with Revit 2022+ journals
-- Compatibility: Journal.User now works with Revit 2022+ journals
-- Compatibility: JournalCommand.ID now works with Revit 2022+ journals
-- Compatibility: JournalComment.Key now works with Revit 2022+ journals
-- Compatibility: JournalData.Key now works with Revit 2022+ journals
-- Bugfix: KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
-- Compatibility: WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User in Revit 2020+
-- Compatibility: WorksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
-- Bugfix: WorksharingLog.SessionByID now performs correctly again
+### Bugfixes:
+- Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
+- Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
+- Journal.ByPath now classifies JournalGUIResourceUsage lines correctly again
+- Journal.LoadedAssemblies now working again
+- Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
+- KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
+- WorksharingLog.SessionByID now performs correctly again
+### Compatibility:
+- Journal.ByPath now classifies JournalSystemInformation lines correctly in Revit 2021+ journals
+- Journal.OSVersion now works with Revit 2021+ journals
+- Journal.RevitVersion now works with Revit 2022+ journals
+- Journal.StartupTime now works with Revit 2022+ journals
+- Journal.User now works with Revit 2022+ journals
+- JournalCommand.ID now works with Revit 2022+ journals
+- JournalComment.Key now works with Revit 2022+ journals
+- JournalData.Key now works with Revit 2022+ journals
+- WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User for Revit 2020+ worksharing logs
+- WorksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
 
 ## 2.3.1
 - New node: SyncEvent.WasAborted
