@@ -24,7 +24,7 @@ This is a dictionary of all the terms I found in worksharing logs so far. Some a
 | ReconnectInMiddle | Starting a new session after connectivity was lost | YES |
 | RelinquishAllMine | Using the Relinquish All command | NO |
 | RL | Reloading latest. This may appear on its own or as a subaction of ```STC```. | NO |
-| ROB | relinquish borrowed elements for autojoin | NO |
+| ROB | Relinquish borrowed elements for autojoin | NO |
 | server | ... | YES |
 | Session | Worksharing session | YES |
 | STC | Syncing with central model | YES |
