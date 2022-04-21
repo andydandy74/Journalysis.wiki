@@ -22,6 +22,7 @@
 - JournalCommand.ID now works with Revit 2022+ journals
 - JournalComment.Key now works with Revit 2022+ journals
 - JournalData.Key now works with Revit 2022+ journals
+- JournalDirective.Key now works with Revit 2022+ journals
 - WorksharingLog.ByPath now correctly returns WorksharingSession.Central, WorksharingSession.Journal & WorksharingSession.User for Revit 2020+ worksharing logs
 - WorksharingLog.ByPath now correctly detects Dynamo Version in Revit 2022+
 
