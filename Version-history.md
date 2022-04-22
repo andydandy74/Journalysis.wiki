@@ -10,6 +10,7 @@
 - Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now classifies JournalGUIResourceUsage lines correctly again
 - Journal.LoadedAssemblies now working again
+- Journal.LoadedModel should be more stable now 
 - Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
 - KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
 - WorksharingLog.SessionByID now performs correctly again
