@@ -6,9 +6,7 @@
 ## 2.4.0
 (not yet released)
 ### Changes:
-- Journal.ByPath now provides feedback on parsing issues
-- KeyboardShortcuts.ByPath now provides feedback on parsing issues
-- WorksharingLog.ByPath now provides feedback on parsing issues
+- Journal.ByPath, KeyboardShortcuts.ByPath & WorksharingLog.ByPath now have improved error reporting in that they report the line that couldn't be parsed
 ### Bugfixes:
 - Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
 - Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
