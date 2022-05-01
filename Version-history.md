@@ -11,6 +11,7 @@
 - Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
 - Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now classifies JournalGUIResourceUsage lines correctly again
+- Journal.ByPath now has no issues when parsing journals that have recorded active RhinoInsideRevit usage
 - Journal.LoadedAssemblies now working again
 - Journal.LoadedModel should be more stable now 
 - Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
