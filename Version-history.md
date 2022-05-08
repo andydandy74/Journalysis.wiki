@@ -4,9 +4,9 @@
 # Journalysis for Dynamo 2.x
 
 ## 2.4.0
-### Changes:
+### Changes
 - Journal.ByPath, KeyboardShortcuts.ByPath & WorksharingLog.ByPath now have improved error reporting in that they report the line that couldn't be parsed
-### Bugfixes:
+### Bugfixes
 - Journal.ByPath now processes JournalDirective lines that contain errors (previously causing the node to fail)
 - Journal.ByPath now works more robustly with journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now classifies JournalGUIResourceUsage lines correctly again
@@ -16,7 +16,7 @@
 - Journal.StartupTime now reports correctly for sessions started by double-clicking a Revit file
 - KeyboardShortcuts.ByPath now has no issues processing keyboard shortcut files that contain null bytes (contribution by [Deniz Maral](https://github.com/denizmaral))
 - WorksharingLog.SessionByID now performs correctly again
-### Compatibility:
+### Compatibility
 - Journal.ByPath now classifies JournalSystemInformation lines correctly in Revit 2021+ journals
 - Journal.OSVersion now works with Revit 2021+ journals
 - Journal.RevitVersion now works with Revit 2022+ journals
