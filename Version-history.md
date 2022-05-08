@@ -4,7 +4,6 @@
 # Journalysis for Dynamo 2.x
 
 ## 2.4.0
-(not yet released)
 ### Changes:
 - Journal.ByPath, KeyboardShortcuts.ByPath & WorksharingLog.ByPath now have improved error reporting in that they report the line that couldn't be parsed
 ### Bugfixes:
