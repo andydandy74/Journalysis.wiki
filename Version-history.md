@@ -2,6 +2,10 @@
 - [Journalysis for Dynamo 1.x](#journalysis-for-dynamo-1x)
 
 # Journalysis for Dynamo 2.x
+## 2.4.1
+(Not yet published)
+### Changes
+- Support for documentation browser view extension
 
 ## 2.4.0
 ### Changes
