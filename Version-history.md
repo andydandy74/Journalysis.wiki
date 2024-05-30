@@ -9,7 +9,7 @@
 - Migration of 2.6.0 to CPython
 
 # Journalysis for Dynamo 2.x
-## 2.6.0
+## 2.12.0
 (Not yet published)
 ### Changes
 - Support for documentation browser view extension
