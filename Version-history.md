@@ -11,6 +11,8 @@
 # Journalysis for Dynamo 2.x
 ## 2.12.0
 (Not yet published)
+### Compatibility
+- Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
 ### Changes
 - Support for documentation browser view extension
 ### Bugfixes
