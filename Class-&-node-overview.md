@@ -41,6 +41,7 @@
 | GetDate() | Journal.Date | DateTime |
 | GetDateTimeByBlock() | Journal.DateTimeByBlock | DateTime |
 | GetDateTimeByBlocks() | Journal.DateTimeByBlock | DateTime[] |
+| GetExceptions() | Journal.Exceptions | <a href="#class-recordedexception">RecordedException[]</a> |
 | GetFirstLines() | Journal.FirstLines | <a href="#class-journalline">JournalLine[]</a> |
 | GetLastLines() | Journal.LastLines | <a href="#class-journalline">JournalLine[]</a> |
 | GetLinesByBlock() | Journal.LinesByBlock | <a href="#class-journalline">JournalLine[]</a> |
