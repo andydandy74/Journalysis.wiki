@@ -19,6 +19,7 @@ The package enables you to process three types of Revit-related files:
   * [LoadedAssembly](Class-&-node-overview#class-loadedassembly)
   * [LoadedModel](Class-&-node-overview#class-loadedmodel)
     * [LoadedModelEvent](Class-&-node-overview#class-loadedmodelevent)
+  * [RecordedException](Class-&-node-overview#class-recordedexception)
 ### Journal blocks
 * ```Journals``` are structured into blocks. 
 * Each block starts with a ```JournalTimeStamp``` (except block 0). 
