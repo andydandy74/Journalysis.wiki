@@ -220,6 +220,7 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | Python Method / Property | Dynamo Node | Data Type |
 | --- | --- | --- |
 | DateTime | JournalTimeStamp.DateTime | DateTime |
+| DebugInfoType | JournalTimeStamp.DebugInfoType | String |
 | Description | JournalTimeStamp.Description | String |
 | TimeStampType | JournalTimeStamp.Type | String |
 
@@ -270,6 +271,18 @@ _(Inherits from <a href="#class-journalline">JournalLine</a>)_
 | DateTime | LoadedModelEvent.DateTime | DateTime |
 | JournalLine | LoadedModelEvent.JournalLine | <a href="#class-journalline">JournalLine</a> |
 | Type | LoadedModelEvent.Type | String |
+
+#### Class RecordedException
+| Python Method / Property | Dynamo Node | Data Type |
+| --- | --- | --- |
+| \_\_init\_\_() | - | <a href="#class-recordedexception">RecordedException</a> |
+| AppGUID | RecordedException.AppGUID | String |
+| AppName | RecordedException.AppName | String |
+| Event | RecordedException.Event | String |
+| JournalLine | LoadedModelEvent.JournalLine | <a href="#class-journalline">JournalLine</a> |
+| Message | RecordedException.Message | String |
+| StackTrace | RecordedException.StackTrace | String |
+| Type | RecordedException.Type | String |
 
 ### Paths
 | Dynamo Node | Data Type |
