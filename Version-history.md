@@ -13,6 +13,16 @@
 (Not yet published)
 ### Compatibility
 - Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
+### New nodes
+- Journal.Exceptions
+- JournalTimeStamp.DebugInfoType
+- RecordedException.AppGUID
+- RecordedException.AppName
+- RecordedException.Event
+- RecordedException.JournalLine
+- RecordedException.Message
+- RecordedException.StackTrace
+- RecordedException.Type
 ### Changes
 - Support for documentation browser view extension
 ### Bugfixes
