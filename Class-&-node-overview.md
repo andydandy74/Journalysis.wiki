@@ -20,6 +20,7 @@
    - <a href="#class-loadedassembly">Class LoadedAssembly</a>
    - <a href="#class-loadedmodel">Class LoadedModel</a>
       - <a href="#class-loadedmodelevent">Class LoadedModelEvent</a>
+   - <a href="#class-recordedexception">Class RecordedException</a>
    - <a href="#paths">Paths</a>
 - <a href="#class-keyboardshortcuts">Class KeyboardShortcuts</a>
    - <a href="#class-keyboardshortcutcommand">Class KeyboardShortcutCommand</a>
