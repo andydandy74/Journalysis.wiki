@@ -11,8 +11,6 @@
 # Journalysis for Dynamo 2.x
 ## 2.12.0
 (Not yet published)
-### Compatibility
-- Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
 ### New nodes
 - Journal.Exceptions
 - JournalTimeStamp.DebugInfoType
@@ -29,6 +27,8 @@
 ### Bugfixes
 - More fixes in Journal.ByPath for journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now processes journals with missing build or branch info
+### Compatibility
+- Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
 
 ## 2.4.0
 ### Changes
