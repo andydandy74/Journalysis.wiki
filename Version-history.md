@@ -25,6 +25,7 @@
 - RecordedException.Type
 ### Changes
 - Support for documentation browser view extension
+ - Improved line concatenation for JournalTimeStamp lines
 ### Bugfixes
 - More fixes in Journal.ByPath for journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now processes journals with missing build or branch info
