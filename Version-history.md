@@ -23,10 +23,14 @@
 - RecordedException.Type
 ### Changes
 - Support for documentation browser view extension
- - Improved line concatenation for JournalTimeStamp lines
+- Journal.ByPath now has improved line concatenation for JournalTimeStamp lines
 ### Bugfixes
 - More fixes in Journal.ByPath for journals that weren't recorded entirely (i.e. that end in the middle of a line)
 - Journal.ByPath now processes journals with missing build or branch info
+- Journal.MaxRAMPeak will now return a value even if some RAM peak values are null
+- Journal.MaxVMPeak will now return a value even if some VM peak values are null
+- Journal.MinRAMAvailable will now return a value even if some RAM available values are null
+- Journal.MinVMAvailable will now return a value even if some VM available values are null
 ### Compatibility
 - Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
 
