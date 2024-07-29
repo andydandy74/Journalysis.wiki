@@ -40,6 +40,7 @@ The ```Journal.ContainsAPIErrors``` node can be used for identifying journals th
 
 The ```JournalAPIMessage.Type``` node classifies the message type. Here's a list of types I've seen so far:
 * AddedPushbutton
+* AssemblyVersionConflict
 * Exception
 * RegisteredExternalServer
 * RegisteredExternalService
