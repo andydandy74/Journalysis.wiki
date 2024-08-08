@@ -23,7 +23,7 @@
 - RecordedException.Type
 ### Changes
 - Support for documentation browser view extension
-- Journal.ByPath now has improved line concatenation for JournalTimeStamp lines
+- Journal.ByPath now has improved line concatenation for JournalTimeStamp and JournalComment lines
 - JournalAPIMessage.Type now identifies an additional type (AssemblyVersionConflict)
 - Helpers.AllJournalAPIMessageTypes now returns an additional type (AssemblyVersionConflict)
 ### Bugfixes
