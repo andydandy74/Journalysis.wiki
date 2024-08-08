@@ -12,6 +12,7 @@
 ## 2.12.0
 (Not yet published)
 ### New nodes
+- Helpers.AllJournalTimeStampDebugInfoTypes
 - Journal.Exceptions
 - JournalTimeStamp.DebugInfoType
 - RecordedException.AppGUID
