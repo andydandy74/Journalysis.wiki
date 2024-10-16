@@ -34,7 +34,7 @@
 - Journal.MaxVMPeak will now return a value even if some VM peak values are null
 - Journal.MinRAMAvailable will now return a value even if some RAM available values are null
 - Journal.MinVMAvailable will now return a value even if some VM available values are null
-- Journal.StripComments will now process multiple journals at the same time again
+- Journal.StripComments will now process lists of journals
 ### Compatibility
 - Tested against Revit 2024 / 2025 journals, worksharing logs and keyboard shortcuts files
 
