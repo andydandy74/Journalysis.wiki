@@ -4,7 +4,6 @@
 
 # Journalysis for Dynamo 3.x
 ## 3.2.1
-(Not yet published)
 ### Changes
 - Migration of 2.12.0 to CPython
 
