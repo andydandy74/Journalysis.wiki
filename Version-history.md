@@ -10,7 +10,6 @@
 
 # Journalysis for Dynamo 2.x
 ## 2.12.0
-(Not yet published)
 ### New nodes
 - Helpers.AllJournalTimeStampDebugInfoTypes
 - Journal.Exceptions
