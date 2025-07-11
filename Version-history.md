@@ -6,8 +6,9 @@
 ## 3.4.0
 (not yet released)
 ### Changes
-- JournalAPIMessageText now has improved formatting for AssemblyVersionConflicts
+- JournalAPIMessage.Text now has improved formatting for AssemblyVersionConflicts
 - Journal.ByPath now identifies more timestamps correctly
+- Journal.Exceptions has massively improved the parsing of exception types
 
 ## 3.2.1
 ### Changes
