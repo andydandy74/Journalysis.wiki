@@ -3,6 +3,11 @@
 - [Journalysis for Dynamo 1.x](#journalysis-for-dynamo-1x)
 
 # Journalysis for Dynamo 3.x
+## 3.4.0
+(not yet released)
+### Changes
+- JournalAPIMessageText now has improved formatting for AssemblyVersionConflicts
+
 ## 3.2.1
 ### Changes
 - Migration of 2.12.0 to CPython
