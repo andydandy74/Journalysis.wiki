@@ -7,6 +7,7 @@
 (not yet released)
 ### Changes
 - JournalAPIMessageText now has improved formatting for AssemblyVersionConflicts
+- Journal.ByPath now identifies more timestamps correctly
 
 ## 3.2.1
 ### Changes
