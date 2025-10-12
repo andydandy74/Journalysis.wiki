@@ -12,6 +12,8 @@
 - JournalAPIMessage.Text now has improved formatting for AssemblyVersionConflicts
 - Journal.ByPath now identifies more timestamps correctly
 - Journal.Exceptions has massively improved the parsing of exception types
+### Compatibility
+- Tested against Revit 2026 journals, worksharing logs and keyboard shortcuts files
 
 ## 3.2.1
 ### Changes
