@@ -5,6 +5,9 @@
 # Journalysis for Dynamo 3.x
 ## 3.4.0
 (not yet released)
+### New nodes
+- LoadedAssembly.VendorDetails
+- LoadedAssembly.Version
 ### Changes
 - JournalAPIMessage.Text now has improved formatting for AssemblyVersionConflicts
 - Journal.ByPath now identifies more timestamps correctly
