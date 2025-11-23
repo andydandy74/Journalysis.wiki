@@ -6,6 +6,7 @@
 ## 3.4.0
 (not yet released)
 ### New nodes
+- Journal.RevitRelease
 - LoadedAssembly.VendorDetails
 - LoadedAssembly.Version
 ### Changes
