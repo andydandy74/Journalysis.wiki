@@ -13,6 +13,8 @@
 - JournalAPIMessage.Text now has improved formatting for AssemblyVersionConflicts
 - Journal.ByPath now identifies more timestamps correctly
 - Journal.Exceptions has massively improved the parsing of exception types
+### Bugfixes
+- Journal.RevitBranch now correctly returns the Revit branch again
 ### Compatibility
 - Tested against Revit 2026 journals, worksharing logs and keyboard shortcuts files
 
